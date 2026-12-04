@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 
@@ -18,7 +18,6 @@
   <!-- فونت‌های وب‌سایت -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
@@ -55,6 +54,7 @@
       <span>Kamran Faizi <span class="brand-dot"></span></span>
     </a>
 
+    <!-- منوی موبایل -->
     <button
       class="menu-toggle"
       type="button"
@@ -66,105 +66,165 @@
       <span></span>
     </button>
 
+    <!-- منوی اصلی -->
     <nav class="main-nav" aria-label="منوی اصلی">
-
       <a class="nav-link active" href="#home" data-i18n="navigation.home">خانه</a>
       <a class="nav-link" href="#about" data-i18n="navigation.about">درباره من</a>
       <a class="nav-link" href="#skills" data-i18n="navigation.skills">مهارت‌ها</a>
       <a class="nav-link" href="#projects" data-i18n="navigation.projects">پروژه‌ها</a>
       <a class="nav-link" href="#journey" data-i18n="navigation.journey">مسیر من</a>
       <a class="nav-link" href="#contact" data-i18n="navigation.contact">ارتباط</a>
-
     </nav>
 
     <div class="header-actions">
 
+      <!-- انتخاب زبان -->
       <div class="language-picker">
 
-  <button
-    class="language-toggle"
-    type="button"
-    aria-label="انتخاب زبان"
-    aria-haspopup="menu"
-    aria-expanded="false"
-    aria-controls="language-menu"
-    data-i18n-aria="ui.selectLanguage"
-  >
-    <span class="language-icon">◎</span>
-    <span class="language-label">فارسی</span>
-    <span class="language-arrow">⌄</span>
-  </button>
+        <button
+          class="language-toggle"
+          type="button"
+          aria-label="انتخاب زبان"
+          aria-haspopup="menu"
+          aria-expanded="false"
+          aria-controls="language-menu"
+          data-i18n-aria="ui.selectLanguage"
+        >
+          <span class="language-icon">◎</span>
+          <span class="language-label">فارسی</span>
+          <span class="language-arrow">⌄</span>
+        </button>
 
-  <div
-    class="language-menu"
-    id="language-menu"
-    role="menu"
-    hidden
-  >
+        <!-- منوی زبان‌ها -->
+        <div
+          class="language-menu"
+          id="language-menu"
+          role="menu"
+          hidden
+        >
 
-    <button type="button" class="language-option" data-language="fa" role="menuitemradio" aria-checked="true">
-      <span>🇮🇷</span>
-      <span>فارسی</span>
-      <span class="language-check">✓</span>
-    </button>
+          <button
+            type="button"
+            class="language-option"
+            data-language="fa"
+            role="menuitemradio"
+            aria-checked="true"
+          >
+            <img src="assets/images/flags/fa.svg" alt="" class="language-flag">
+            <span>فارسی</span>
+            <span class="language-check">✓</span>
+          </button>
 
-    <button type="button" class="language-option" data-language="en" role="menuitemradio" aria-checked="false">
-      <span>🇬🇧</span>
-      <span>English</span>
-      <span class="language-check">✓</span>
-    </button>
+          <button
+            type="button"
+            class="language-option"
+            data-language="en"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/en.svg" alt="" class="language-flag">
+            <span>English</span>
+            <span class="language-check">✓</span>
+          </button>
 
-    <button type="button" class="language-option" data-language="de" role="menuitemradio" aria-checked="false">
-      <span>🇩🇪</span>
-      <span>Deutsch</span>
-      <span class="language-check">✓</span>
-    </button>
+          <button
+            type="button"
+            class="language-option"
+            data-language="de"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/de.svg" alt="" class="language-flag">
+            <span>Deutsch</span>
+            <span class="language-check">✓</span>
+          </button>
 
-    <button type="button" class="language-option" data-language="fr" role="menuitemradio" aria-checked="false">
-      <span>🇫🇷</span>
-      <span>Français</span>
-      <span class="language-check">✓</span>
-    </button>
+          <button
+            type="button"
+            class="language-option"
+            data-language="fr"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/fr.svg" alt="" class="language-flag">
+            <span>Français</span>
+            <span class="language-check">✓</span>
+          </button>
 
-    <button type="button" class="language-option" data-language="es" role="menuitemradio" aria-checked="false">
-      <span>🇪🇸</span>
-      <span>Español</span>
-      <span class="language-check">✓</span>
-    </button>
+          <button
+            type="button"
+            class="language-option"
+            data-language="es"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/es.svg" alt="" class="language-flag">
+            <span>Español</span>
+            <span class="language-check">✓</span>
+          </button>
 
-    <button type="button" class="language-option" data-language="ru" role="menuitemradio" aria-checked="false">
-      <span>🇷🇺</span>
-      <span>Русский</span>
-      <span class="language-check">✓</span>
-    </button>
+          <button
+            type="button"
+            class="language-option"
+            data-language="ru"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/ru.svg" alt="" class="language-flag">
+            <span>Русский</span>
+            <span class="language-check">✓</span>
+          </button>
 
-    <button type="button" class="language-option" data-language="ar" role="menuitemradio" aria-checked="false">
-      <span>🇸🇦</span>
-      <span>العربية</span>
-      <span class="language-check">✓</span>
-    </button>
+          <button
+            type="button"
+            class="language-option"
+            data-language="ar"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/ar.svg" alt="" class="language-flag">
+            <span>العربية</span>
+            <span class="language-check">✓</span>
+          </button>
 
-    <button type="button" class="language-option" data-language="zh" role="menuitemradio" aria-checked="false">
-      <span>🇨🇳</span>
-      <span>中文</span>
-      <span class="language-check">✓</span>
-    </button>
+          <button
+            type="button"
+            class="language-option"
+            data-language="zh"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/zh.svg" alt="" class="language-flag">
+            <span>中文</span>
+            <span class="language-check">✓</span>
+          </button>
 
-    <button type="button" class="language-option" data-language="ja" role="menuitemradio" aria-checked="false">
-      <span>🇯🇵</span>
-      <span>日本語</span>
-      <span class="language-check">✓</span>
-    </button>
+          <button
+            type="button"
+            class="language-option"
+            data-language="ja"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/ja.svg" alt="" class="language-flag">
+            <span>日本語</span>
+            <span class="language-check">✓</span>
+          </button>
 
-    <button type="button" class="language-option" data-language="ko" role="menuitemradio" aria-checked="false">
-      <span>🇰🇷</span>
-      <span>한국어</span>
-      <span class="language-check">✓</span>
-    </button>
+          <button
+            type="button"
+            class="language-option"
+            data-language="ko"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/ko.svg" alt="" class="language-flag">
+            <span>한국어</span>
+            <span class="language-check">✓</span>
+          </button>
 
-  </div>
-
-</div>
+        </div>
+      </div>
 
       <a
         class="theme-mark"
@@ -224,13 +284,11 @@
         <div class="visual-glow"></div>
 
         <div class="orb-stage">
-
           <canvas
             id="orb"
             role="img"
             aria-label="کره شیشه‌ای سایبری در حال چرخش"
           ></canvas>
-
         </div>
 
         <div class="visual-caption">
@@ -251,7 +309,6 @@
     <section class="about section-shell section-block" id="about">
 
       <div class="section-heading reveal">
-
         <span class="section-label" data-i18n="about.label">
           ۰۱ / درباره من
         </span>
@@ -259,7 +316,6 @@
         <h2 data-i18n="about.heading">
           کنجکاوی، نیروی محرک همه‌چیز است.
         </h2>
-
       </div>
 
       <div class="about-grid">
@@ -303,7 +359,7 @@
 
     </section>
 
-    <!-- بخش مهارت‌ها و حوزه‌های علاقه -->
+    <!-- مهارت‌ها و حوزه‌های علاقه -->
     <section class="section-shell section-block" id="skills">
 
       <div class="section-heading reveal">
@@ -320,9 +376,7 @@
 
       <div class="cards-grid">
 
-        <!-- کارت توسعه وب -->
         <article class="info-card reveal">
-
           <span class="card-icon">⌘</span>
 
           <h3 data-i18n="skills.web">توسعه وب</h3>
@@ -330,12 +384,9 @@
           <p data-i18n="skills.webDescription">
             ساخت تجربه‌های دیجیتال تمیز، واکنش‌گرا و کاربردی.
           </p>
-
         </article>
 
-        <!-- کارت هوش مصنوعی -->
         <article class="info-card reveal">
-
           <span class="card-icon">◈</span>
 
           <h3 data-i18n="skills.ai">هوش مصنوعی</h3>
@@ -343,12 +394,9 @@
           <p data-i18n="skills.aiDescription">
             شناخت سیستم‌های هوشمند و تجربه ابزارهای هوش مصنوعی.
           </p>
-
         </article>
 
-        <!-- کارت امنیت سایبری -->
         <article class="info-card reveal">
-
           <span class="card-icon">⌁</span>
 
           <h3 data-i18n="skills.cybersecurity">امنیت سایبری</h3>
@@ -356,14 +404,13 @@
           <p data-i18n="skills.cybersecurityDescription">
             یادگیری مبانی شبکه، سیستم‌ها و امنیت دیجیتال.
           </p>
-
         </article>
 
       </div>
 
     </section>
 
-    <!-- بخش پروژه‌های منتخب -->
+    <!-- پروژه‌های منتخب -->
     <section
       class="section-shell section-block projects-section"
       id="projects"
@@ -461,12 +508,10 @@
         <div class="project-info">
 
           <div class="project-meta">
-
             <span class="project-status">
               <span></span>
               <span data-i18n="projects.completed">تکمیل‌شده</span>
             </span>
-
           </div>
 
           <h3 data-i18n="projects.login">
@@ -572,7 +617,12 @@
           ایده‌ای داشتی؟ بفرست، با هم جلو بریم.
         </h2>
 
-        <a class="button button-primary" href="mailto:cumrun.faizi@gmail.com">
+        <a
+          class="button button-primary"
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=cumrun.faizi@gmail.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           <span data-i18n="contact.button">پیام بده</span>
           <span>↗</span>
         </a>
@@ -583,8 +633,11 @@
           <!-- ایمیل -->
           <a
             class="contact-social"
-            href="mailto:cumrun.faizi@gmail.com"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=cumrun.faizi@gmail.com"
             aria-label="ارسال ایمیل"
+            title="ارسال ایمیل"
+            target="_blank"
+            rel="noopener noreferrer"
           >
 
             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -615,7 +668,14 @@
           </a>
 
           <!-- تلگرام -->
-          <a href="#" class="contact-social" aria-label="تلگرام" title="تلگرام">
+          <a
+            href="https://t.me/lilkamiiii"
+            class="contact-social"
+            aria-label="تلگرام"
+            title="تلگرام"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
 
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="m22 2-7 20-4-9-9-4Z"/>
@@ -627,7 +687,14 @@
           </a>
 
           <!-- اینستاگرام -->
-          <a href="#" class="contact-social" aria-label="اینستاگرام" title="اینستاگرام">
+          <a
+            href="https://www.instagram.com/kamran_faiizy/"
+            class="contact-social"
+            aria-label="اینستاگرام"
+            title="اینستاگرام"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
 
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <rect x="3" y="3" width="18" height="18" rx="5"/>
@@ -640,7 +707,12 @@
           </a>
 
           <!-- یوتیوب -->
-          <a href="#" class="contact-social" aria-label="یوتیوب" title="یوتیوب">
+          <a
+            href="#"
+            class="contact-social"
+            aria-label="یوتیوب"
+            title="یوتیوب"
+          >
 
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <rect x="2" y="5" width="20" height="14" rx="4"/>
@@ -652,7 +724,14 @@
           </a>
 
           <!-- لینکدین -->
-          <a href="#" class="contact-social" aria-label="لینکدین" title="لینکدین">
+          <a
+            href="https://www.linkedin.com/in/kamran-faizy-zad-11b1b9454/"
+            class="contact-social"
+            aria-label="لینکدین"
+            title="لینکدین"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
 
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M4 9v11M4 4v.1M9 20v-7a4 4 0 0 1 8 0v7M9 9v11"/>
@@ -699,3 +778,4 @@
 
 </body>
 </html>
+```

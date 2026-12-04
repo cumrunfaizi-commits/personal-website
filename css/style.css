@@ -1375,3 +1375,61 @@ transition: all 0.3s ease;
 html[lang="en"] body {
   --font: var(--font-en);
 }
+
+/* =========================================
+   LANGUAGE FLAGS - SVG
+   نمایش یکسان پرچم‌ها در تمام دستگاه‌ها
+========================================= */
+
+.language-flag {
+  display: block;
+  width: 23px;
+  height: 16px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 3px;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* پرچم داخل دکمه انتخاب زبان */
+.language-toggle .language-flag {
+  width: 23px;
+  height: 16px;
+}
+
+/* پرچم‌های داخل منوی زبان */
+.language-option .language-flag {
+  width: 24px;
+  height: 17px;
+}
+
+/* جلوگیری از تغییر اندازه تصاویر */
+.language-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* جلوگیری از کوچک شدن پرچم */
+.language-flag {
+  flex-shrink: 0;
+}
+
+/* نمایش صحیح در دستگاه‌های لمسی */
+.language-option img {
+  pointer-events: none;
+}
+
+/* نمایش صحیح در موبایل */
+@media (max-width: 768px) {
+  .language-flag {
+    width: 24px;
+    height: 17px;
+  }
+}
+/* جلوگیری از نمایش منوی زبان هنگام بسته بودن */
+.language-menu[hidden] {
+  display: none !important;
+}

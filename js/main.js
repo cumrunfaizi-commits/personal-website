@@ -1,3 +1,4 @@
+
 (() => {
   'use strict';
 
@@ -32,6 +33,9 @@
   let currentLanguage = 'fa';
   let translations = {};
 
+  // شناسه درخواست برای جلوگیری از تداخل بارگذاری زبان‌ها
+  let languageRequestId = 0;
+
   // دریافت ترجمه از فایل زبان
   function getTranslation(path) {
     return path.split('.').reduce((value, key) => {
@@ -50,8 +54,10 @@
 
   // به‌روزرسانی زبان انتخاب‌شده در منو
   function updateLanguageMenu() {
-    if (label) {
-      label.textContent = languageSettings[currentLanguage].label;
+    const settings = languageSettings[currentLanguage];
+
+    if (label && settings) {
+      label.textContent = settings.label;
     }
 
     document.querySelectorAll('.language-option').forEach((option) => {
@@ -62,34 +68,24 @@
     });
   }
 
-  // بارگذاری فایل زبان
-  async function loadLanguage(language) {
-    if (!supportedLanguages.includes(language)) {
-      language = 'fa';
-    }
-
+  // ذخیره زبان انتخاب‌شده
+  function saveLanguage(language) {
     try {
-      const response = await fetch(`assets/i18n/${language}.json`);
+      localStorage.setItem('cck-language', language);
+    } catch (error) {
+      console.warn('Could not save language preference:', error);
+    }
+  }
 
-      if (!response.ok) {
-        throw new Error(`Could not load ${language}.json`);
-      }
+  // دریافت زبان ذخیره‌شده
+  function getSavedLanguage() {
+    try {
+      const saved = localStorage.getItem('cck-language');
 
-      const data = await response.json();
-
-      translations = data;
-      currentLanguage = language;
-
-      applyLanguage();
-      saveLanguage(language);
-      updateLanguageMenu();
+      return supportedLanguages.includes(saved) ? saved : 'fa';
 
     } catch (error) {
-      console.error('Language loading error:', error);
-
-      if (language !== 'fa') {
-        await loadLanguage('fa');
-      }
+      return 'fa';
     }
   }
 
@@ -99,6 +95,7 @@
 
     if (!settings) return;
 
+    // تنظیم زبان و جهت صفحه
     root.lang = currentLanguage;
     root.dir = settings.dir;
     document.body.dir = settings.dir;
@@ -139,18 +136,19 @@
       }
     });
 
-    // عنوان و توضیحات صفحه
+    // عنوان صفحه
     if (title) {
       title.textContent =
         getTranslation('site.title') || title.textContent;
     }
 
+    // توضیحات صفحه
     if (description) {
       description.content =
         getTranslation('site.description') || description.content;
     }
 
-    // برچسب منوی انتخاب زبان
+    // برچسب دکمه انتخاب زبان
     if (toggle) {
       toggle.setAttribute(
         'aria-label',
@@ -186,44 +184,93 @@
     document.body.classList.toggle('rtl', settings.dir === 'rtl');
     document.body.classList.toggle('ltr', settings.dir === 'ltr');
 
+    // به‌روزرسانی منوی زبان
     updateLanguageMenu();
   }
 
-  // ذخیره زبان انتخاب‌شده
-  function saveLanguage(language) {
+  // بارگذاری فایل زبان
+  async function loadLanguage(language) {
+    if (!supportedLanguages.includes(language)) {
+      language = 'fa';
+    }
+
+    // ایجاد شناسه جدید برای این درخواست
+    const requestId = ++languageRequestId;
+
     try {
-      localStorage.setItem('cck-language', language);
+      const response = await fetch(`assets/i18n/${language}.json`);
+
+      if (!response.ok) {
+        throw new Error(`Could not load ${language}.json`);
+      }
+
+      const data = await response.json();
+
+      if (!data || typeof data !== 'object') {
+        throw new Error(`Invalid translation file: ${language}.json`);
+      }
+
+      // جلوگیری از اعمال پاسخ درخواست‌های قدیمی
+      if (requestId !== languageRequestId) return;
+
+      // ثبت ترجمه‌ها و زبان جدید
+      translations = data;
+      currentLanguage = language;
+
+      // اعمال ترجمه‌ها
+      applyLanguage();
+
+      // ذخیره انتخاب کاربر
+      saveLanguage(language);
+
+      // به‌روزرسانی منو
+      updateLanguageMenu();
+
     } catch (error) {
-      console.warn('Could not save language preference:', error);
+      // اگر درخواست جدیدتری شروع شده باشد، این خطا نادیده گرفته می‌شود
+      if (requestId !== languageRequestId) return;
+
+      console.error('Language loading error:', error);
+
+      // در صورت خطا، بازگشت به زبان فارسی
+      if (language !== 'fa') {
+        await loadLanguage('fa');
+      }
     }
   }
 
-  // دریافت زبان ذخیره‌شده
-  function getSavedLanguage() {
-    try {
-      const saved = localStorage.getItem('cck-language');
-
-      return supportedLanguages.includes(saved) ? saved : 'fa';
-
-    } catch (error) {
-      return 'fa';
+  // راه‌اندازی منوی انتخاب زبان
+  function initializeLanguageMenu() {
+    if (!toggle || !menu) {
+      console.error('Language menu elements were not found.');
+      return;
     }
-  }
 
-  // باز و بسته شدن منو با کلیک روی دکمه
-  if (toggle && menu) {
-    toggle.addEventListener('click', () => {
+    // وضعیت اولیه منو
+    setMenuState(false);
+
+    // باز و بسته شدن منو
+    toggle.addEventListener('click', (event) => {
+      event.stopPropagation();
+
       const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+
       setMenuState(!isOpen);
     });
 
     // انتخاب زبان از منو
     menu.addEventListener('click', (event) => {
-      const option = event.target.closest('.language-option');
+      const target = event.target;
 
-      if (!option) return;
+      if (!(target instanceof Element)) return;
+
+      const option = target.closest('.language-option');
+
+      if (!option || !menu.contains(option)) return;
 
       const selectedLanguage = option.dataset.language;
+
+      if (!supportedLanguages.includes(selectedLanguage)) return;
 
       setMenuState(false);
 
@@ -234,7 +281,12 @@
 
     // بستن منو با کلیک بیرون از آن
     document.addEventListener('click', (event) => {
-      if (!event.target.closest('.language-picker')) {
+      const target = event.target;
+
+      if (
+        target instanceof Element &&
+        !target.closest('.language-picker')
+      ) {
         setMenuState(false);
       }
     });
@@ -242,12 +294,23 @@
     // بستن منو با کلید Escape
     document.addEventListener('keydown', (event) => {
       if (event.key === 'Escape') {
-        setMenuState(false);
+        const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+
+        if (isOpen) {
+          setMenuState(false);
+          toggle.focus();
+        }
       }
     });
+
+    // به‌روزرسانی وضعیت اولیه منو
+    updateLanguageMenu();
   }
 
-  // بارگذاری زبان اولیه
+  // راه‌اندازی سیستم زبان
+  initializeLanguageMenu();
+
+  // بارگذاری زبان ذخیره‌شده
   loadLanguage(getSavedLanguage());
 
 })();
