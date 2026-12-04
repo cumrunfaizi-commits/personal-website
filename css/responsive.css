@@ -1237,26 +1237,33 @@
 
 .language-option .language-flag-svg {
   display: block !important;
+
   width: 24px !important;
   height: 17px !important;
-  min-width: 24px;
-  max-width: 24px;
+
+  min-width: 24px !important;
+  max-width: 24px !important;
+
   flex: 0 0 24px;
+
   object-fit: contain;
+  object-position: center;
+
   border-radius: 3px;
   overflow: hidden;
+
   pointer-events: none;
   user-select: none;
   -webkit-user-drag: none;
 }
 
-/* ایموجی‌ها به صورت پیش‌فرض مخفی باشند */
+/* مخفی بودن ایموجی در دسکتاپ */
 
 .language-option .language-flag-emoji {
-  display: none;
+  display: none !important;
 }
 
-/* تنظیم فاصله و چینش پرچم‌ها */
+/* چینش گزینه‌های زبان */
 
 .language-option {
   display: flex;
@@ -1264,25 +1271,13 @@
   gap: 11px;
 }
 
-/* جلوگیری از نمایش منوی بسته */
-
-.language-menu[hidden] {
-  display: none !important;
-}
-
-/* =========================================
-   نمایش ایموجی پرچم در موبایل
-========================================= */
+/* نمایش ایموجی پرچم در موبایل */
 
 @media (max-width: 768px) {
-
-  /* مخفی کردن تصاویر SVG */
 
   .language-option .language-flag-svg {
     display: none !important;
   }
-
-  /* نمایش ایموجی پرچم‌ها */
 
   .language-option .language-flag-emoji {
     display: inline-flex !important;
