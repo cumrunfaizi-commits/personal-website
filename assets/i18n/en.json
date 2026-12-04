@@ -1,0 +1,85 @@
+{
+  "site": {
+    "title": "Kamran Faizi | Personal Website",
+    "language": "English"
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "journey": "My Journey",
+    "contact": "Contact"
+  },
+  "hero": {
+    "welcome": "Welcome to My World",
+    "kicker": "Creative Mind · Technology Enthusiast",
+    "heading": "Beyond What the Mind Can Imagine.",
+    "description": "I build ideas, explore technology, and shape the future.",
+    "projects": "Explore Projects",
+    "about": "About Me",
+    "orb": "Rotating Cyber Glass Orb",
+    "caption": "Ideas in Motion",
+    "scroll": "Scroll Down to Discover More"
+  },
+  "about": {
+    "label": "01 / ABOUT ME",
+    "heading": "Curiosity Drives Everything.",
+    "description": "I'm Kamran, passionate about technology, building, and experimenting. I enjoy discovering how things work, connecting ideas, and turning curiosity into real projects.",
+    "secondary": "This website is a living space for my experiences, progress, and the things I create.",
+    "curiosity": "Curiosity",
+    "problem": "Problem Solving",
+    "ideas": "New Ideas",
+    "high": "High",
+    "always": "Always"
+  },
+  "skills": {
+    "label": "02 / AREAS OF INTEREST",
+    "heading": "Fields I'm Exploring.",
+    "web": "Web Development",
+    "webDescription": "Building clean, responsive, and practical digital experiences.",
+    "ai": "Artificial Intelligence",
+    "aiDescription": "Understanding intelligent systems and exploring AI tools.",
+    "cybersecurity": "Cybersecurity",
+    "cybersecurityDescription": "Learning the foundations of networks, systems, and digital security."
+  },
+  "projects": {
+    "label": "03 / SELECTED PROJECTS",
+    "heading": "Ideas Turned into Reality.",
+    "intro": "Every project is part of my learning journey and experience.",
+    "completed": "Completed",
+    "login": "Login and Registration Interface Design",
+    "loginDescription": "A modern interface for signing in and creating accounts, focused on simplicity, user experience, and visual details.",
+    "welcome": "Welcome",
+    "signIn": "Sign In",
+    "username": "Username or Email",
+    "password": "Password",
+    "signup": "Don't have an account? Sign Up",
+    "viewLive": "View Live Version",
+    "view": "View Project",
+    "source": "Source Code",
+    "continue": "Continue Exploring",
+    "future": "Future Projects"
+  },
+  "journey": {
+    "label": "04 / LEARNING JOURNEY",
+    "heading": "One Step Ahead Every Day.",
+    "description": "Always learning, building, and improving."
+  },
+  "contact": {
+    "label": "05 / LET'S CONNECT",
+    "heading": "Have an Idea?",
+    "description": "Send it over. Let's move forward together.",
+    "button": "Send a Message",
+    "email": "Email",
+    "github": "GitHub",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "youtube": "YouTube",
+    "linkedin": "LinkedIn"
+  },
+  "footer": {
+    "copyright": "Designed to Evolve. © 2026",
+    "backToTop": "Back to Top"
+  }
+}

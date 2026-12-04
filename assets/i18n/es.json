@@ -1,0 +1,91 @@
+{
+  "site": {
+    "title": "Kamran Faizi | Sitio web personal",
+    "language": "Español",
+    "description": "Kamran Faizi | Sitio web personal sobre tecnología, creatividad y desarrollo digital."
+  },
+  "navigation": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "skills": "Intereses",
+    "projects": "Proyectos",
+    "journey": "Mi trayectoria",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "welcome": "Bienvenido a mi mundo",
+    "kicker": "Mente creativa · Apasionado por la tecnología",
+    "heading": "Más allá de lo que la mente puede imaginar.",
+    "description": "Creo ideas, exploro la tecnología y contribuyo a dar forma al futuro.",
+    "projects": "Explorar proyectos",
+    "about": "Sobre mí",
+    "orb": "Una esfera de cristal cibernética giratoria",
+    "caption": "Ideas en movimiento",
+    "scroll": "Desplázate hacia abajo para descubrir más"
+  },
+  "about": {
+    "label": "01 / SOBRE MÍ",
+    "heading": "La curiosidad es la fuerza que impulsa todo.",
+    "description": "Soy Kamran y me interesan la tecnología, la creación y la experimentación. Disfruto descubriendo cómo funcionan las cosas, conectando ideas y convirtiendo la curiosidad en proyectos reales.",
+    "secondary": "Este sitio web es un espacio vivo para mis experimentos, avances y creaciones.",
+    "curiosity": "Curiosidad",
+    "problem": "Alta",
+    "ideas": "Resolución de problemas",
+    "high": "Siempre",
+    "always": "Nuevas ideas"
+  },
+  "skills": {
+    "label": "02 / ÁREAS DE INTERÉS",
+    "heading": "Áreas que estoy explorando.",
+    "web": "Desarrollo web",
+    "webDescription": "Crear experiencias digitales limpias, adaptables y útiles.",
+    "ai": "Inteligencia artificial",
+    "aiDescription": "Explorar sistemas inteligentes y experimentar con herramientas de IA.",
+    "cybersecurity": "Ciberseguridad",
+    "cybersecurityDescription": "Aprender los fundamentos de redes, sistemas y seguridad digital."
+  },
+  "projects": {
+    "label": "03 / PROYECTOS DESTACADOS",
+    "heading": "Ideas que se hicieron realidad.",
+    "intro": "Cada proyecto forma parte de mi aprendizaje y experiencia.",
+    "completed": "Completado",
+    "login": "Diseño de interfaz de inicio de sesión y registro",
+    "loginDescription": "Una interfaz moderna para iniciar sesión y crear una cuenta, centrada en la simplicidad, la experiencia del usuario y los detalles visuales.",
+    "welcome": "Bienvenido",
+    "signIn": "Iniciar sesión",
+    "username": "Nombre de usuario o correo electrónico",
+    "password": "Contraseña",
+    "signup": "Registrarse",
+    "viewLive": "Ver proyecto en línea",
+    "view": "Ver proyecto",
+    "source": "Código fuente",
+    "continue": "El camino continúa",
+    "future": "Próximos proyectos"
+  },
+  "journey": {
+    "label": "04 / MI TRAYECTORIA",
+    "heading": "Cada día, un paso más adelante que ayer.",
+    "description": "Siempre creando, aprendiendo y mejorando."
+  },
+  "contact": {
+    "label": "05 / CONECTEMOS",
+    "heading": "¿Tienes una idea? Envíamela. Hagámosla realidad juntos.",
+    "description": "Conectemos y demos vida a nuevas ideas.",
+    "button": "Enviar un mensaje",
+    "email": "Correo electrónico",
+    "github": "GitHub",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "youtube": "YouTube",
+    "linkedin": "LinkedIn"
+  },
+  "footer": {
+    "copyright": "Diseñado para evolucionar. © 2026",
+    "backToTop": "Volver arriba"
+  },
+  "ui": {
+    "openMenu": "Abrir menú",
+    "home": "Página de inicio de Kamran",
+    "switchLanguage": "Cambiar idioma"
+  }
+}

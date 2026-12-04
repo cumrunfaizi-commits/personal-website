@@ -1,0 +1,61 @@
+
+/* =========================================
+   جایگاه کره سایبری
+========================================= */
+
+.orb-stage {
+  position: relative;
+
+  width: min(760px, 100%);
+  aspect-ratio: 1;
+
+  margin-inline: auto;
+
+  display: grid;
+  place-items: center;
+
+  isolation: isolate;
+}
+
+/* =========================================
+   بوم نمایش کره
+========================================= */
+
+#orb {
+  position: relative;
+  z-index: 1;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  background: transparent;
+}
+
+/* =========================================
+   نور منعکس‌شده زیر کره
+========================================= */
+
+.orb-stage::after {
+  content: "";
+
+  position: absolute;
+  z-index: 0;
+
+  left: 18%;
+  right: 18%;
+  bottom: 6%;
+
+  height: 9%;
+
+  background: radial-gradient(
+    ellipse,
+    rgba(57, 255, 136, 0.35),
+    rgba(57, 255, 136, 0) 70%
+  );
+
+  filter: blur(10px);
+
+  pointer-events: none;
+}

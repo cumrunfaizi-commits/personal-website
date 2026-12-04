@@ -1,0 +1,701 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b09">
+  <meta
+    name="description"
+    content="کامران فیضی | وب‌سایت شخصی، فناوری و توسعه خلاقانه."
+  >
+
+  <title>Kamran Faizi | وب‌سایت شخصی</title>
+
+  <link rel="icon" type="image/png" href="assets/images/icon-title.png">
+
+  <!-- فونت‌های وب‌سایت -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- فایل‌های استایل -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/orb.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- فایل‌های جاوااسکریپت -->
+  <script src="js/main.js" defer></script>
+  <script src="js/interactions.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/orb.js" defer></script>
+</head>
+
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <!-- سربرگ سایت -->
+  <header class="site-header">
+
+    <a
+      class="brand"
+      href="#home"
+      aria-label="صفحه اصلی کامران"
+      data-i18n-aria="ui.home"
+    >
+      <span class="brand-mark">C</span>
+      <span>Kamran Faizi <span class="brand-dot"></span></span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="باز کردن منو"
+      aria-expanded="false"
+      data-i18n-aria="ui.openMenu"
+    >
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="منوی اصلی">
+
+      <a class="nav-link active" href="#home" data-i18n="navigation.home">خانه</a>
+      <a class="nav-link" href="#about" data-i18n="navigation.about">درباره من</a>
+      <a class="nav-link" href="#skills" data-i18n="navigation.skills">مهارت‌ها</a>
+      <a class="nav-link" href="#projects" data-i18n="navigation.projects">پروژه‌ها</a>
+      <a class="nav-link" href="#journey" data-i18n="navigation.journey">مسیر من</a>
+      <a class="nav-link" href="#contact" data-i18n="navigation.contact">ارتباط</a>
+
+    </nav>
+
+    <div class="header-actions">
+
+      <div class="language-picker">
+
+  <button
+    class="language-toggle"
+    type="button"
+    aria-label="انتخاب زبان"
+    aria-haspopup="menu"
+    aria-expanded="false"
+    aria-controls="language-menu"
+    data-i18n-aria="ui.selectLanguage"
+  >
+    <span class="language-icon">◎</span>
+    <span class="language-label">فارسی</span>
+    <span class="language-arrow">⌄</span>
+  </button>
+
+  <div
+    class="language-menu"
+    id="language-menu"
+    role="menu"
+    hidden
+  >
+
+    <button type="button" class="language-option" data-language="fa" role="menuitemradio" aria-checked="true">
+      <span>🇮🇷</span>
+      <span>فارسی</span>
+      <span class="language-check">✓</span>
+    </button>
+
+    <button type="button" class="language-option" data-language="en" role="menuitemradio" aria-checked="false">
+      <span>🇬🇧</span>
+      <span>English</span>
+      <span class="language-check">✓</span>
+    </button>
+
+    <button type="button" class="language-option" data-language="de" role="menuitemradio" aria-checked="false">
+      <span>🇩🇪</span>
+      <span>Deutsch</span>
+      <span class="language-check">✓</span>
+    </button>
+
+    <button type="button" class="language-option" data-language="fr" role="menuitemradio" aria-checked="false">
+      <span>🇫🇷</span>
+      <span>Français</span>
+      <span class="language-check">✓</span>
+    </button>
+
+    <button type="button" class="language-option" data-language="es" role="menuitemradio" aria-checked="false">
+      <span>🇪🇸</span>
+      <span>Español</span>
+      <span class="language-check">✓</span>
+    </button>
+
+    <button type="button" class="language-option" data-language="ru" role="menuitemradio" aria-checked="false">
+      <span>🇷🇺</span>
+      <span>Русский</span>
+      <span class="language-check">✓</span>
+    </button>
+
+    <button type="button" class="language-option" data-language="ar" role="menuitemradio" aria-checked="false">
+      <span>🇸🇦</span>
+      <span>العربية</span>
+      <span class="language-check">✓</span>
+    </button>
+
+    <button type="button" class="language-option" data-language="zh" role="menuitemradio" aria-checked="false">
+      <span>🇨🇳</span>
+      <span>中文</span>
+      <span class="language-check">✓</span>
+    </button>
+
+    <button type="button" class="language-option" data-language="ja" role="menuitemradio" aria-checked="false">
+      <span>🇯🇵</span>
+      <span>日本語</span>
+      <span class="language-check">✓</span>
+    </button>
+
+    <button type="button" class="language-option" data-language="ko" role="menuitemradio" aria-checked="false">
+      <span>🇰🇷</span>
+      <span>한국어</span>
+      <span class="language-check">✓</span>
+    </button>
+
+  </div>
+
+</div>
+
+      <a
+        class="theme-mark"
+        href="#home"
+        aria-label="بازگشت به بالا"
+        data-i18n-aria="footer.backToTop"
+      >↗</a>
+
+    </div>
+
+  </header>
+
+  <main>
+
+    <!-- بخش اصلی -->
+    <section class="hero section-shell" id="home">
+
+      <div class="hero-copy reveal">
+
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          <span data-i18n="hero.welcome">به دنیای من خوش آمدید</span>
+          <span class="eyebrow-spark">✦</span>
+        </div>
+
+        <p class="hero-kicker" data-i18n="hero.kicker">
+          ذهن خلاق · علاقه‌مند به فناوری
+        </p>
+
+        <h1 data-i18n="hero.heading">
+          فراتر از آنچه در ذهن می‌گنجد.
+        </h1>
+
+        <p class="hero-description" data-i18n="hero.description">
+          ایده‌ها را می‌سازم، فناوری را کشف می‌کنم و به آینده شکل می‌دهم.
+        </p>
+
+        <div class="hero-actions">
+
+          <a class="button button-primary" href="#projects">
+            <span>✦</span>
+            <span data-i18n="hero.projects">مشاهده پروژه‌ها</span>
+            <span>→</span>
+          </a>
+
+          <a class="button button-ghost" href="#about">
+            <span>◉</span>
+            <span data-i18n="hero.about">درباره من</span>
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="hero-visual reveal">
+
+        <div class="visual-glow"></div>
+
+        <div class="orb-stage">
+
+          <canvas
+            id="orb"
+            role="img"
+            aria-label="کره شیشه‌ای سایبری در حال چرخش"
+          ></canvas>
+
+        </div>
+
+        <div class="visual-caption">
+          <span class="status-dot"></span>
+          <span data-i18n="hero.caption">ایده‌ها در حرکت</span>
+        </div>
+
+      </div>
+
+      <a class="scroll-cue" href="#about">
+        <span class="scroll-icon">↓</span>
+        <span data-i18n="hero.scroll">برای کشف بیشتر پایین بروید</span>
+      </a>
+
+    </section>
+
+    <!-- درباره من -->
+    <section class="about section-shell section-block" id="about">
+
+      <div class="section-heading reveal">
+
+        <span class="section-label" data-i18n="about.label">
+          ۰۱ / درباره من
+        </span>
+
+        <h2 data-i18n="about.heading">
+          کنجکاوی، نیروی محرک همه‌چیز است.
+        </h2>
+
+      </div>
+
+      <div class="about-grid">
+
+        <div class="about-copy reveal">
+
+          <p data-i18n="about.description">
+            من کامران هستم. علاقه‌مند به فناوری، ساختن و تجربه کردن.
+            از کشف سازوکار چیزها، پیوند دادن ایده‌ها و تبدیل کنجکاوی
+            به پروژه‌های واقعی لذت می‌برم.
+          </p>
+
+          <p class="muted" data-i18n="about.secondary">
+            این وب‌سایت فضایی زنده برای تجربه‌ها، پیشرفت‌ها و چیزهایی
+            است که می‌سازم.
+          </p>
+
+        </div>
+
+        <!-- آمار و ویژگی‌ها -->
+        <div class="stats-grid reveal">
+
+          <div class="stat-card">
+            <strong>∞</strong>
+            <span data-i18n="about.curiosity">کنجکاوی</span>
+          </div>
+
+          <div class="stat-card">
+            <strong data-i18n="about.high">زیاد</strong>
+            <span data-i18n="about.problem">توانایی حل مسئله</span>
+          </div>
+
+          <div class="stat-card">
+            <strong data-i18n="about.always">همیشگی</strong>
+            <span data-i18n="about.ideas">ایده‌های جدید</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- بخش مهارت‌ها و حوزه‌های علاقه -->
+    <section class="section-shell section-block" id="skills">
+
+      <div class="section-heading reveal">
+
+        <span class="section-label" data-i18n="skills.label">
+          ۰۲ / حوزه‌های علاقه
+        </span>
+
+        <h2 data-i18n="skills.heading">
+          حوزه‌هایی که در حال کشفشان هستم.
+        </h2>
+
+      </div>
+
+      <div class="cards-grid">
+
+        <!-- کارت توسعه وب -->
+        <article class="info-card reveal">
+
+          <span class="card-icon">⌘</span>
+
+          <h3 data-i18n="skills.web">توسعه وب</h3>
+
+          <p data-i18n="skills.webDescription">
+            ساخت تجربه‌های دیجیتال تمیز، واکنش‌گرا و کاربردی.
+          </p>
+
+        </article>
+
+        <!-- کارت هوش مصنوعی -->
+        <article class="info-card reveal">
+
+          <span class="card-icon">◈</span>
+
+          <h3 data-i18n="skills.ai">هوش مصنوعی</h3>
+
+          <p data-i18n="skills.aiDescription">
+            شناخت سیستم‌های هوشمند و تجربه ابزارهای هوش مصنوعی.
+          </p>
+
+        </article>
+
+        <!-- کارت امنیت سایبری -->
+        <article class="info-card reveal">
+
+          <span class="card-icon">⌁</span>
+
+          <h3 data-i18n="skills.cybersecurity">امنیت سایبری</h3>
+
+          <p data-i18n="skills.cybersecurityDescription">
+            یادگیری مبانی شبکه، سیستم‌ها و امنیت دیجیتال.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- بخش پروژه‌های منتخب -->
+    <section
+      class="section-shell section-block projects-section"
+      id="projects"
+    >
+
+      <div class="section-heading reveal">
+
+        <span class="section-label" data-i18n="projects.label">
+          ۰۳ / پروژه‌های منتخب
+        </span>
+
+        <h2 data-i18n="projects.heading">
+          چیزهایی که از ایده به واقعیت رسیدند.
+        </h2>
+
+        <p class="projects-intro" data-i18n="projects.intro">
+          هر پروژه، بخشی از مسیر یادگیری و تجربه من است.
+        </p>
+
+      </div>
+
+      <!-- پروژه اصلی -->
+      <article class="project-feature reveal">
+
+        <a
+          href="https://cumrunfaizi-commits.github.io/my-website/login/index.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="project-visual"
+          aria-label="مشاهده پروژه ورود و ثبت‌نام"
+        >
+
+          <div class="project-browser">
+
+            <div class="browser-top">
+
+              <div class="browser-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+
+              <span class="browser-address">my-project / login</span>
+              <span class="browser-symbol">↗</span>
+
+            </div>
+
+            <div class="login-preview">
+
+              <div class="preview-glow"></div>
+
+              <div class="preview-card">
+
+                <span class="preview-logo"></span>
+
+                <span class="preview-welcome" data-i18n="projects.welcome">
+                  خوش آمدید
+                </span>
+
+                <h3 data-i18n="projects.signIn">ورود به حساب</h3>
+
+                <div class="preview-field">
+                  <span data-i18n="projects.username">نام کاربری یا ایمیل</span>
+                </div>
+
+                <div class="preview-field">
+                  <span data-i18n="projects.password">رمز عبور</span>
+                  <span>● ● ● ● ● ●</span>
+                </div>
+
+                <div class="preview-button" data-i18n="projects.signIn">
+                  ورود به حساب
+                </div>
+
+                <span class="preview-footer">
+                  <span data-i18n="projects.signup">
+                    حساب کاربری ندارید؟ ثبت‌نام کنید
+                  </span>
+                </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <span class="project-image-hint">
+            <span data-i18n="projects.viewLive">مشاهده نسخه زنده</span>
+            <span>↗</span>
+          </span>
+
+        </a>
+
+        <!-- توضیحات پروژه -->
+        <div class="project-info">
+
+          <div class="project-meta">
+
+            <span class="project-status">
+              <span></span>
+              <span data-i18n="projects.completed">تکمیل‌شده</span>
+            </span>
+
+          </div>
+
+          <h3 data-i18n="projects.login">
+            طراحی رابط کاربری ورود و ثبت‌نام
+          </h3>
+
+          <p data-i18n="projects.loginDescription">
+            طراحی یک رابط کاربری مدرن برای ورود و ایجاد حساب کاربری،
+            با تمرکز بر سادگی، تجربه کاربری و جزئیات بصری.
+          </p>
+
+          <div class="project-tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="project-actions">
+
+            <a
+              href="https://cumrunfaizi-commits.github.io/my-website/login/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link project-link-primary"
+            >
+              <span data-i18n="projects.view">مشاهده پروژه</span>
+              <span>↗</span>
+            </a>
+
+            <a
+              href="https://github.com/cumrunfaizi-commits/my-website"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-link project-link-secondary"
+            >
+              <span data-i18n="projects.source">کدهای منبع</span>
+              <span>⌘</span>
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+      <!-- پروژه‌های آینده -->
+      <div class="future-projects">
+
+        <div class="future-heading">
+          <span data-i18n="projects.continue">ادامه مسیر</span>
+          <span data-i18n="projects.future">پروژه‌های آینده</span>
+        </div>
+
+        <div class="future-line"></div>
+
+      </div>
+
+    </section>
+
+    <!-- مسیر یادگیری -->
+    <section
+      class="section-shell section-block journey-section"
+      id="journey"
+    >
+
+      <div class="section-heading reveal">
+
+        <span class="section-label" data-i18n="journey.label">
+          ۰۴ / مسیر یادگیری
+        </span>
+
+        <h2 data-i18n="journey.heading">
+          هر روز یک قدم جلوتر از دیروز.
+        </h2>
+
+      </div>
+
+      <p class="journey-note reveal" data-i18n="journey.description">
+        در حال تلاش برای ساختن و بهتر کردن.
+      </p>
+
+      <div class="journey-line">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+    </section>
+
+    <!-- ارتباط با من -->
+    <section
+      class="section-shell contact-section section-block"
+      id="contact"
+    >
+
+      <div class="contact-panel reveal">
+
+        <span class="section-label" data-i18n="contact.label">
+          ۰۵ / در ارتباط باشیم
+        </span>
+
+        <h2 data-i18n="contact.heading">
+          ایده‌ای داشتی؟ بفرست، با هم جلو بریم.
+        </h2>
+
+        <a class="button button-primary" href="mailto:cumrun.faizi@gmail.com">
+          <span data-i18n="contact.button">پیام بده</span>
+          <span>↗</span>
+        </a>
+
+        <!-- شبکه‌های اجتماعی -->
+        <div class="contact-socials">
+
+          <!-- ایمیل -->
+          <a
+            class="contact-social"
+            href="mailto:cumrun.faizi@gmail.com"
+            aria-label="ارسال ایمیل"
+          >
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3 7 9 6 9-6"/>
+            </svg>
+
+            <span data-i18n="contact.email">ایمیل</span>
+
+          </a>
+
+          <!-- گیت‌هاب -->
+          <a
+            href="https://github.com/cumrunfaizi-commits"
+            class="contact-social"
+            aria-label="GitHub"
+            title="GitHub"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.2-1.5 6.2-6.7a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.7S17.6 1 15 3.1a13.3 13.3 0 0 0-7 0C5.4 1 4.2 1.4 4.2 1.4a4.8 4.8 0 0 0-.1 3.7 5.2 5.2 0 0 0-1.4 3.7c0 5.1 3.2 6.3 6.2 6.6A3.4 3.4 0 0 0 8 18.1V22"/>
+            </svg>
+
+            <span data-i18n="contact.github">گیت‌هاب</span>
+
+          </a>
+
+          <!-- تلگرام -->
+          <a href="#" class="contact-social" aria-label="تلگرام" title="تلگرام">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m22 2-7 20-4-9-9-4Z"/>
+              <path d="M22 2 11 13"/>
+            </svg>
+
+            <span data-i18n="contact.telegram">تلگرام</span>
+
+          </a>
+
+          <!-- اینستاگرام -->
+          <a href="#" class="contact-social" aria-label="اینستاگرام" title="اینستاگرام">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+            </svg>
+
+            <span data-i18n="contact.instagram">اینستاگرام</span>
+
+          </a>
+
+          <!-- یوتیوب -->
+          <a href="#" class="contact-social" aria-label="یوتیوب" title="یوتیوب">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="5" width="20" height="14" rx="4"/>
+              <path d="m10 9 5 3-5 3Z" fill="currentColor" stroke="none"/>
+            </svg>
+
+            <span data-i18n="contact.youtube">یوتیوب</span>
+
+          </a>
+
+          <!-- لینکدین -->
+          <a href="#" class="contact-social" aria-label="لینکدین" title="لینکدین">
+
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 9v11M4 4v.1M9 20v-7a4 4 0 0 1 8 0v7M9 9v11"/>
+              <circle cx="4" cy="4" r="1"/>
+            </svg>
+
+            <span data-i18n="contact.linkedin">لینکدین</span>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- پابرگ -->
+  <footer class="site-footer section-shell">
+
+    <a
+      class="brand"
+      href="#home"
+      aria-label="صفحه اصلی کامران"
+      data-i18n-aria="ui.home"
+    >
+      <span class="brand-mark">C</span>
+      <span>Kamran Faizi <span class="brand-dot"></span></span>
+    </a>
+
+    <span data-i18n="footer.copyright">
+      طراحی‌شده برای تکامل. © ۲۰۲۶
+    </span>
+
+    <a
+      href="#home"
+      class="back-top"
+      aria-label="بازگشت به بالای صفحه"
+      data-i18n-aria="footer.backToTop"
+    >↑</a>
+
+  </footer>
+
+</body>
+</html>

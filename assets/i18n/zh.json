@@ -1,0 +1,85 @@
+{
+  "site": {
+    "title": "Kamran Faizi | 个人网站",
+    "language": "中文"
+  },
+  "navigation": {
+    "home": "首页",
+    "about": "关于我",
+    "skills": "技能",
+    "projects": "项目",
+    "journey": "我的历程",
+    "contact": "联系"
+  },
+  "hero": {
+    "welcome": "欢迎来到我的世界",
+    "kicker": "创意思维 · 科技爱好者",
+    "heading": "超越想象的边界。",
+    "description": "创造想法，探索科技，塑造未来。",
+    "projects": "查看项目",
+    "about": "关于我",
+    "orb": "旋转的赛博玻璃球",
+    "caption": "让想法不断前进",
+    "scroll": "向下滚动，探索更多"
+  },
+  "about": {
+    "label": "01 / 关于我",
+    "heading": "好奇心驱动一切。",
+    "description": "我叫 Kamran，热爱科技、创造与探索。我喜欢了解事物的运作方式，将不同想法联系起来，并把好奇心转化为真实的项目。",
+    "secondary": "这个网站记录着我的经历、成长，以及我创造的各种作品。",
+    "curiosity": "好奇心",
+    "problem": "解决问题",
+    "ideas": "新想法",
+    "high": "很高",
+    "always": "始终如此"
+  },
+  "skills": {
+    "label": "02 / 兴趣领域",
+    "heading": "正在探索的领域。",
+    "web": "网页开发",
+    "webDescription": "打造简洁、响应迅速且实用的数字体验。",
+    "ai": "人工智能",
+    "aiDescription": "了解智能系统，探索人工智能工具。",
+    "cybersecurity": "网络安全",
+    "cybersecurityDescription": "学习网络、系统与数字安全的基础知识。"
+  },
+  "projects": {
+    "label": "03 / 精选项目",
+    "heading": "将想法变为现实。",
+    "intro": "每一个项目都是我学习与成长历程的一部分。",
+    "completed": "已完成",
+    "login": "登录与注册界面设计",
+    "loginDescription": "一个现代化的登录与账户注册界面，注重简洁性、用户体验和视觉细节。",
+    "welcome": "欢迎",
+    "signIn": "登录账户",
+    "username": "用户名或邮箱",
+    "password": "密码",
+    "signup": "还没有账户？立即注册",
+    "viewLive": "查看在线版本",
+    "view": "查看项目",
+    "source": "源代码",
+    "continue": "继续探索",
+    "future": "未来项目"
+  },
+  "journey": {
+    "label": "04 / 学习历程",
+    "heading": "每天都比昨天更进一步。",
+    "description": "不断学习、创造与进步。"
+  },
+  "contact": {
+    "label": "05 / 联系我",
+    "heading": "有一个好想法吗？",
+    "description": "告诉我，让我们一起向前迈进。",
+    "button": "发送消息",
+    "email": "电子邮件",
+    "github": "GitHub",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "youtube": "YouTube",
+    "linkedin": "LinkedIn"
+  },
+  "footer": {
+    "copyright": "为不断进化而设计。© 2026",
+    "backToTop": "返回顶部"
+  }
+}

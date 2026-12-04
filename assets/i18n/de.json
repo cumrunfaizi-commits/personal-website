@@ -1,0 +1,91 @@
+{
+  "site": {
+    "title": "Kamran Faizi | Persönliche Website",
+    "language": "Deutsch",
+    "description": "Kamran Faizi | Persönliche Website über Technologie, Kreativität und digitale Entwicklung."
+  },
+  "navigation": {
+    "home": "Startseite",
+    "about": "Über mich",
+    "skills": "Interessen",
+    "projects": "Projekte",
+    "journey": "Mein Weg",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "welcome": "Willkommen in meiner Welt",
+    "kicker": "Kreativer Geist · Technologiebegeistert",
+    "heading": "Jenseits dessen, was der Geist sich vorstellen kann.",
+    "description": "Ich entwickle Ideen, entdecke Technologien und gestalte die Zukunft mit.",
+    "projects": "Projekte entdecken",
+    "about": "Über mich",
+    "orb": "Eine rotierende Cyber-Glaskugel",
+    "caption": "Ideen in Bewegung",
+    "scroll": "Nach unten scrollen, um mehr zu entdecken"
+  },
+  "about": {
+    "label": "01 / ÜBER MICH",
+    "heading": "Neugier ist die treibende Kraft hinter allem.",
+    "description": "Ich bin Kamran und interessiere mich für Technologie, Entwicklung und Experimente. Ich entdecke gerne, wie Dinge funktionieren, verbinde Ideen und verwandle Neugier in echte Projekte.",
+    "secondary": "Diese Website ist ein lebendiger Ort für meine Experimente, Fortschritte und kreativen Arbeiten.",
+    "curiosity": "Neugier",
+    "problem": "Hoch",
+    "ideas": "Problemlösung",
+    "high": "Immer",
+    "always": "Neue Ideen"
+  },
+  "skills": {
+    "label": "02 / INTERESSENBEREICHE",
+    "heading": "Bereiche, die ich erkunde.",
+    "web": "Webentwicklung",
+    "webDescription": "Entwicklung sauberer, responsiver und nützlicher digitaler Erlebnisse.",
+    "ai": "Künstliche Intelligenz",
+    "aiDescription": "Intelligente Systeme entdecken und mit KI-Werkzeugen experimentieren.",
+    "cybersecurity": "Cybersicherheit",
+    "cybersecurityDescription": "Die Grundlagen von Netzwerken, Systemen und digitaler Sicherheit erlernen."
+  },
+  "projects": {
+    "label": "03 / AUSGEWÄHLTE PROJEKTE",
+    "heading": "Dinge, die von Ideen zur Realität wurden.",
+    "intro": "Jedes Projekt ist ein Teil meiner Lernreise und Erfahrung.",
+    "completed": "Abgeschlossen",
+    "login": "Anmelde- und Registrierungsoberfläche",
+    "loginDescription": "Eine moderne Benutzeroberfläche zum Anmelden und Erstellen eines Kontos, mit Fokus auf Einfachheit, Benutzererfahrung und visuellen Details.",
+    "welcome": "Willkommen",
+    "signIn": "Anmelden",
+    "username": "Benutzername oder E-Mail",
+    "password": "Passwort",
+    "signup": "Registrieren",
+    "viewLive": "Live-Projekt ansehen",
+    "view": "Projekt ansehen",
+    "source": "Quellcode",
+    "continue": "Die Reise geht weiter",
+    "future": "Zukünftige Projekte"
+  },
+  "journey": {
+    "label": "04 / MEIN WEG",
+    "heading": "Jeden Tag einen Schritt weiter als gestern.",
+    "description": "Ständig entwickeln, lernen und besser werden."
+  },
+  "contact": {
+    "label": "05 / LASS UNS IN KONTAKT TRETEN",
+    "heading": "Hast du eine Idee? Schick sie mir. Lass sie uns gemeinsam verwirklichen.",
+    "description": "Lass uns in Kontakt treten und neue Ideen verwirklichen.",
+    "button": "Nachricht senden",
+    "email": "E-Mail",
+    "github": "GitHub",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "youtube": "YouTube",
+    "linkedin": "LinkedIn"
+  },
+  "footer": {
+    "copyright": "Entwickelt, um sich weiterzuentwickeln. © 2026",
+    "backToTop": "Zurück nach oben"
+  },
+  "ui": {
+    "openMenu": "Menü öffnen",
+    "home": "Kamrans Startseite",
+    "switchLanguage": "Sprache ändern"
+  }
+}

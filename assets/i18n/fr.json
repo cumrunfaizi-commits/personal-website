@@ -1,0 +1,91 @@
+{
+  "site": {
+    "title": "Kamran Faizi | Site personnel",
+    "language": "Français",
+    "description": "Kamran Faizi | Site personnel consacré à la technologie, à la créativité et au développement numérique."
+  },
+  "navigation": {
+    "home": "Accueil",
+    "about": "À propos",
+    "skills": "Centres d’intérêt",
+    "projects": "Projets",
+    "journey": "Mon parcours",
+    "contact": "Contact"
+  },
+  "hero": {
+    "welcome": "Bienvenue dans mon univers",
+    "kicker": "Esprit créatif · Passionné de technologie",
+    "heading": "Au-delà de ce que l'esprit peut imaginer.",
+    "description": "Je donne vie aux idées, j'explore la technologie et je contribue à façonner l'avenir.",
+    "projects": "Découvrir les projets",
+    "about": "À propos de moi",
+    "orb": "Une sphère de verre cybernétique en rotation",
+    "caption": "Les idées en mouvement",
+    "scroll": "Faites défiler pour en découvrir davantage"
+  },
+  "about": {
+    "label": "01 / À PROPOS",
+    "heading": "La curiosité est le moteur de toute chose.",
+    "description": "Je suis Kamran, passionné par la technologie, la création et l'expérimentation. J'aime comprendre comment les choses fonctionnent, relier les idées et transformer la curiosité en projets concrets.",
+    "secondary": "Ce site est un espace vivant consacré à mes expériences, mes progrès et mes créations.",
+    "curiosity": "Curiosité",
+    "problem": "Élevée",
+    "ideas": "Résolution de problèmes",
+    "high": "Toujours",
+    "always": "Nouvelles idées"
+  },
+  "skills": {
+    "label": "02 / CENTRES D'INTÉRÊT",
+    "heading": "Les domaines que j'explore.",
+    "web": "Développement web",
+    "webDescription": "Créer des expériences numériques modernes, adaptatives et utiles.",
+    "ai": "Intelligence artificielle",
+    "aiDescription": "Explorer les systèmes intelligents et expérimenter avec les outils d'IA.",
+    "cybersecurity": "Cybersécurité",
+    "cybersecurityDescription": "Apprendre les fondamentaux des réseaux, des systèmes et de la sécurité numérique."
+  },
+  "projects": {
+    "label": "03 / PROJETS À LA UNE",
+    "heading": "Des idées devenues réalité.",
+    "intro": "Chaque projet fait partie de mon parcours d'apprentissage et de mon expérience.",
+    "completed": "Terminé",
+    "login": "Interface de connexion et d'inscription",
+    "loginDescription": "Une interface moderne pour se connecter et créer un compte, axée sur la simplicité, l'expérience utilisateur et les détails visuels.",
+    "welcome": "Bienvenue",
+    "signIn": "Se connecter",
+    "username": "Nom d'utilisateur ou e-mail",
+    "password": "Mot de passe",
+    "signup": "S'inscrire",
+    "viewLive": "Voir le projet en ligne",
+    "view": "Voir le projet",
+    "source": "Code source",
+    "continue": "L'aventure continue",
+    "future": "Projets à venir"
+  },
+  "journey": {
+    "label": "04 / MON PARCOURS",
+    "heading": "Chaque jour, un pas de plus qu'hier.",
+    "description": "Toujours créer, apprendre et progresser."
+  },
+  "contact": {
+    "label": "05 / RESTONS EN CONTACT",
+    "heading": "Une idée ? Envoyez-la-moi. Réalisons-la ensemble.",
+    "description": "Restons en contact et donnons vie à de nouvelles idées.",
+    "button": "Envoyer un message",
+    "email": "E-mail",
+    "github": "GitHub",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "youtube": "YouTube",
+    "linkedin": "LinkedIn"
+  },
+  "footer": {
+    "copyright": "Conçu pour évoluer. © 2026",
+    "backToTop": "Retour en haut"
+  },
+  "ui": {
+    "openMenu": "Ouvrir le menu",
+    "home": "Page d'accueil de Kamran",
+    "switchLanguage": "Changer de langue"
+  }
+}

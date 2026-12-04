@@ -1,0 +1,85 @@
+{
+  "site": {
+    "title": "Kamran Faizi | 個人ウェブサイト",
+    "language": "日本語"
+  },
+  "navigation": {
+    "home": "ホーム",
+    "about": "プロフィール",
+    "skills": "スキル",
+    "projects": "プロジェクト",
+    "journey": "これまでの歩み",
+    "contact": "お問い合わせ"
+  },
+  "hero": {
+    "welcome": "私の世界へようこそ",
+    "kicker": "創造的な思考 · テクノロジー愛好家",
+    "heading": "想像のその先へ。",
+    "description": "アイデアを形にし、テクノロジーを探求し、未来を創造します。",
+    "projects": "プロジェクトを見る",
+    "about": "私について",
+    "orb": "回転するサイバーガラスの球体",
+    "caption": "動き続けるアイデア",
+    "scroll": "下にスクロールしてさらに見る"
+  },
+  "about": {
+    "label": "01 / 私について",
+    "heading": "好奇心がすべてを動かす。",
+    "description": "私はKamranです。テクノロジーやものづくり、新しい挑戦に情熱を持っています。物事の仕組みを知り、アイデアをつなぎ、好奇心を実際のプロジェクトに変えることが好きです。",
+    "secondary": "このウェブサイトは、私の経験や成長、そして制作したものを紹介する場所です。",
+    "curiosity": "好奇心",
+    "problem": "問題解決",
+    "ideas": "新しいアイデア",
+    "high": "高い",
+    "always": "いつも"
+  },
+  "skills": {
+    "label": "02 / 興味のある分野",
+    "heading": "現在探求している分野。",
+    "web": "ウェブ開発",
+    "webDescription": "シンプルで使いやすく、あらゆる画面に対応するデジタル体験を作ります。",
+    "ai": "人工知能",
+    "aiDescription": "知的システムを理解し、AIツールを探求します。",
+    "cybersecurity": "サイバーセキュリティ",
+    "cybersecurityDescription": "ネットワーク、システム、デジタルセキュリティの基礎を学びます。"
+  },
+  "projects": {
+    "label": "03 / 主なプロジェクト",
+    "heading": "アイデアを現実に。",
+    "intro": "すべてのプロジェクトが、学びと経験の一部です。",
+    "completed": "完成",
+    "login": "ログイン・新規登録画面のデザイン",
+    "loginDescription": "シンプルさ、ユーザー体験、ビジュアルの細部にこだわった、モダンなログイン・アカウント作成画面です。",
+    "welcome": "ようこそ",
+    "signIn": "ログイン",
+    "username": "ユーザー名またはメールアドレス",
+    "password": "パスワード",
+    "signup": "アカウントをお持ちでないですか？新規登録",
+    "viewLive": "公開ページを見る",
+    "view": "プロジェクトを見る",
+    "source": "ソースコード",
+    "continue": "さらに見る",
+    "future": "今後のプロジェクト"
+  },
+  "journey": {
+    "label": "04 / 学習の歩み",
+    "heading": "昨日より一歩先へ。",
+    "description": "学び、作り、成長し続けます。"
+  },
+  "contact": {
+    "label": "05 / つながりましょう",
+    "heading": "何かアイデアがありますか？",
+    "description": "ぜひ聞かせてください。一緒に前へ進みましょう。",
+    "button": "メッセージを送る",
+    "email": "メール",
+    "github": "GitHub",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "youtube": "YouTube",
+    "linkedin": "LinkedIn"
+  },
+  "footer": {
+    "copyright": "進化するためにデザイン。© 2026",
+    "backToTop": "トップへ戻る"
+  }
+}
