@@ -1376,60 +1376,73 @@ html[lang="en"] body {
   --font: var(--font-en);
 }
 
+
 /* =========================================
-   LANGUAGE FLAGS - SVG
-   نمایش یکسان پرچم‌ها در تمام دستگاه‌ها
+   LANGUAGE FLAGS - DESKTOP & MOBILE
 ========================================= */
 
-.language-flag {
+/* نمایش SVG در دسکتاپ */
+
+.language-flag-svg {
   display: block;
-  width: 23px;
-  height: 16px;
-  flex-shrink: 0;
-  object-fit: cover;
+  width: 24px;
+  height: 17px;
+  flex: 0 0 24px;
+
+  object-fit: contain;
   border-radius: 3px;
+
   overflow: hidden;
+  pointer-events: none;
   user-select: none;
   -webkit-user-drag: none;
 }
 
-/* پرچم داخل دکمه انتخاب زبان */
-.language-toggle .language-flag {
-  width: 23px;
-  height: 16px;
+/* ایموجی‌ها در حالت پیش‌فرض مخفی هستند */
+
+.language-flag-emoji {
+  display: none;
 }
 
-/* پرچم‌های داخل منوی زبان */
-.language-option .language-flag {
-  width: 24px;
-  height: 17px;
-}
+/* تنظیم گزینه‌های منوی زبان */
 
-/* جلوگیری از تغییر اندازه تصاویر */
 .language-option {
   display: flex;
   align-items: center;
   gap: 10px;
 }
 
-/* جلوگیری از کوچک شدن پرچم */
-.language-flag {
-  flex-shrink: 0;
-}
+/* جلوگیری از نمایش منوی بسته */
 
-/* نمایش صحیح در دستگاه‌های لمسی */
-.language-option img {
-  pointer-events: none;
-}
-
-/* نمایش صحیح در موبایل */
-@media (max-width: 768px) {
-  .language-flag {
-    width: 24px;
-    height: 17px;
-  }
-}
-/* جلوگیری از نمایش منوی زبان هنگام بسته بودن */
 .language-menu[hidden] {
   display: none !important;
+}
+
+/* =========================================
+   MOBILE - ORIGINAL EMOJI FLAGS
+========================================= */
+
+@media (max-width: 768px) {
+
+  /* مخفی کردن SVG در موبایل */
+
+  .language-flag-svg {
+    display: none !important;
+  }
+
+  /* نمایش ایموجی‌های اصلی */
+
+  .language-flag-emoji {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 24px;
+    min-width: 24px;
+
+    font-size: 19px;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+
 }
