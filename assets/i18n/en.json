@@ -62,7 +62,9 @@
     "future": "Future Projects",
     "store": "Computer Core Multilingual Online Store",
     "storeDescription": "An online store for digital devices with a shopping cart, product filtering and sorting, four languages with right-to-left support, and prices shown in Rial in the Persian version.",
-    "storeAria": "View the Computer Core store"
+    "storeAria": "View the Computer Core store",
+    "viewAll": "View all projects",
+    "loginAria": "View the login and registration project"
   },
   "journey": {
     "label": "04 / LEARNING JOURNEY",
@@ -84,5 +86,24 @@
   "footer": {
     "copyright": "Designed to Evolve. © 2026",
     "backToTop": "Back to Top"
+  },
+  "projectsPage": {
+    "metaTitle": "Projects | Kamran Faizi",
+    "label": "PROJECTS",
+    "heading": "Everything I've Built.",
+    "intro": "My projects, organized by category. New work is added to this collection from time to time.",
+    "all": "All",
+    "catStore": "Online Stores",
+    "catLogin": "Login Pages",
+    "catLanding": "Landing Pages",
+    "catDashboard": "Dashboards",
+    "catApp": "Apps & Tools",
+    "emptyTitle": "Coming soon",
+    "emptyText": "A new project will be added here.",
+    "back": "Back to home",
+    "spiderAria": "View the login page with spider effect",
+    "spiderTitle": "Login & Sign-up Page with Spider Effect",
+    "spiderDescription": "A dark interface with a glass card, login and sign-up tabs, and animated spiders that follow the cursor. Demo only.",
+    "spiderCredit": "Spider animation adapted from meowish's work."
   }
 }

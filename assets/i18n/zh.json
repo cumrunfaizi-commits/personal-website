@@ -62,7 +62,9 @@
     "future": "未来项目",
     "store": "Computer Core 多语言在线商店",
     "storeDescription": "一家数码产品在线商店，具备购物车、商品筛选与排序、四种语言及从右到左排版支持，波斯语版本以里亚尔显示价格。",
-    "storeAria": "查看 Computer Core 商店"
+    "storeAria": "查看 Computer Core 商店",
+    "viewAll": "查看全部项目",
+    "loginAria": "查看登录与注册项目"
   },
   "journey": {
     "label": "04 / 学习历程",
@@ -84,5 +86,24 @@
   "footer": {
     "copyright": "为不断进化而设计。© 2026",
     "backToTop": "返回顶部"
+  },
+  "projectsPage": {
+    "metaTitle": "项目 | Kamran Faizi",
+    "label": "项目",
+    "heading": "我做过的一切。",
+    "intro": "我的项目按类别整理，新作品会不定期加入这个合集。",
+    "all": "全部",
+    "catStore": "在线商店",
+    "catLogin": "登录页面",
+    "catLanding": "落地页",
+    "catDashboard": "仪表盘",
+    "catApp": "应用与工具",
+    "emptyTitle": "敬请期待",
+    "emptyText": "新项目将添加到这里。",
+    "back": "返回首页",
+    "spiderAria": "查看带蜘蛛特效的登录页",
+    "spiderTitle": "带蜘蛛特效的登录与注册页",
+    "spiderDescription": "深色界面，包含玻璃质感卡片、登录与注册标签页，以及跟随光标移动的蜘蛛动画。仅为演示版本。",
+    "spiderCredit": "蜘蛛动画改编自 meowish 的作品。"
   }
 }

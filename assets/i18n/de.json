@@ -63,7 +63,9 @@
     "future": "Zukünftige Projekte",
     "store": "Mehrsprachiger Online-Shop Computer Core",
     "storeDescription": "Ein Online-Shop für digitale Geräte mit Warenkorb, Produktfilter und Sortierung, vier Sprachen mit Rechts-nach-links-Unterstützung und Preisen in Rial in der persischen Version.",
-    "storeAria": "Computer-Core-Shop ansehen"
+    "storeAria": "Computer-Core-Shop ansehen",
+    "viewAll": "Alle Projekte ansehen",
+    "loginAria": "Login- und Registrierungsprojekt ansehen"
   },
   "journey": {
     "label": "04 / MEIN WEG",
@@ -90,5 +92,24 @@
     "openMenu": "Menü öffnen",
     "home": "Kamrans Startseite",
     "switchLanguage": "Sprache ändern"
+  },
+  "projectsPage": {
+    "metaTitle": "Projekte | Kamran Faizi",
+    "label": "PROJEKTE",
+    "heading": "Alles, was ich gebaut habe.",
+    "intro": "Meine Projekte, nach Kategorien geordnet. Von Zeit zu Zeit kommt neue Arbeit zu dieser Sammlung hinzu.",
+    "all": "Alle",
+    "catStore": "Online-Shops",
+    "catLogin": "Login-Seiten",
+    "catLanding": "Landingpages",
+    "catDashboard": "Dashboards",
+    "catApp": "Apps & Tools",
+    "emptyTitle": "Demnächst",
+    "emptyText": "Hier kommt bald ein neues Projekt.",
+    "back": "Zurück zur Startseite",
+    "spiderAria": "Login-Seite mit Spinnen-Effekt ansehen",
+    "spiderTitle": "Login- und Registrierungsseite mit Spinnen-Effekt",
+    "spiderDescription": "Dunkle Oberfläche mit Glaskarte, Tabs für Login und Registrierung und animierten Spinnen, die dem Cursor folgen. Nur Demo.",
+    "spiderCredit": "Spinnen-Animation nach einer Arbeit von meowish angepasst."
   }
 }

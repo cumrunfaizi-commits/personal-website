@@ -1475,3 +1475,15 @@ html[lang="en"] body {
 .project-visual:hover .store-screenshot {
   transform: scale(1.03);
 }
+
+/* دکمه مشاهده همه پروژه‌ها */
+.projects-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 45px;
+}
+
+body[dir="rtl"] .projects-more-arrow {
+  display: inline-block;
+  transform: scaleX(-1);
+}

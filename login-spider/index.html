@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ورود و ثبت‌نام | Spider Effect</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      overflow: hidden;
+      font-family: 'Vazirmatn', system-ui, sans-serif;
+      background: #000;
+      height: 100vh;
+      color: #fff;
+    }
+
+    canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      display: block;
+    }
+
+    .container {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .auth-card {
+      width: 100%;
+      max-width: 420px;
+      background: rgba(15, 15, 20, 0.55);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 40px 36px;
+      box-shadow: 
+        0 25px 50px -12px rgba(0, 0, 0, 0.6),
+        0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+      transition: all 0.4s ease;
+    }
+
+    .auth-card:hover {
+      border-color: rgba(255, 255, 255, 0.2);
+      box-shadow: 
+        0 30px 60px -12px rgba(0, 0, 0, 0.7),
+        0 0 40px rgba(255, 255, 255, 0.03);
+    }
+
+    .logo {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .logo-icon {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 12px;
+      background: linear-gradient(135deg, #ffffff22, #ffffff08);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255,255,255,0.15);
+      font-size: 28px;
+    }
+
+    .logo h1 {
+      font-size: 1.6rem;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      background: linear-gradient(to right, #fff, #ccc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .logo p {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.5);
+      margin-top: 6px;
+      font-weight: 300;
+    }
+
+    .tabs {
+      display: flex;
+      background: rgba(255,255,255,0.06);
+      border-radius: 14px;
+      padding: 5px;
+      margin-bottom: 28px;
+      position: relative;
+    }
+
+    .tab {
+      flex: 1;
+      text-align: center;
+      padding: 12px 0;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: rgba(255,255,255,0.55);
+      cursor: pointer;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+      position: relative;
+      z-index: 2;
+      user-select: none;
+    }
+
+    .tab.active {
+      color: #fff;
+    }
+
+    .tab-indicator {
+      position: absolute;
+      top: 5px;
+      bottom: 5px;
+      width: calc(50% - 5px);
+      background: rgba(255,255,255,0.12);
+      border-radius: 10px;
+      transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      z-index: 1;
+    }
+
+    .tab-indicator.signup {
+      transform: translateX(-100%);
+    }
+
+    .form-section {
+      display: none;
+      animation: fadeIn 0.4s ease;
+    }
+
+    .form-section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+      position: relative;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 7px;
+      font-weight: 400;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 14px 16px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px;
+      color: #fff;
+      font-size: 0.95rem;
+      font-family: inherit;
+      outline: none;
+      transition: all 0.25s ease;
+    }
+
+    .form-group input::placeholder {
+      color: rgba(255,255,255,0.3);
+    }
+
+    .form-group input:focus {
+      border-color: rgba(255,255,255,0.35);
+      background: rgba(255,255,255,0.09);
+      box-shadow: 0 0 0 3px rgba(255,255,255,0.05);
+    }
+
+    .password-toggle {
+      position: absolute;
+      left: 14px;
+      top: 38px;
+      background: none;
+      border: none;
+      color: rgba(255,255,255,0.4);
+      cursor: pointer;
+      font-size: 1.1rem;
+      padding: 4px;
+      transition: color 0.2s;
+    }
+
+    .password-toggle:hover {
+      color: rgba(255,255,255,0.8);
+    }
+
+    .options {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      font-size: 0.85rem;
+    }
+
+    .remember {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255,255,255,0.6);
+      cursor: pointer;
+    }
+
+    .remember input {
+      width: 16px;
+      height: 16px;
+      accent-color: #fff;
+      cursor: pointer;
+    }
+
+    .forgot {
+      color: rgba(255,255,255,0.55);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .forgot:hover {
+      color: #fff;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ffffff, #e0e0e0);
+      color: #111;
+      box-shadow: 0 8px 20px rgba(255,255,255,0.15);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(255,255,255,0.22);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      margin: 24px 0;
+      color: rgba(255,255,255,0.3);
+      font-size: 0.8rem;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: rgba(255,255,255,0.1);
+    }
+
+    .divider span {
+      padding: 0 14px;
+    }
+
+    .socials {
+      display: flex;
+      gap: 12px;
+    }
+
+    .social-btn {
+      flex: 1;
+      padding: 12px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 12px;
+      color: #fff;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.25s ease;
+      font-family: inherit;
+    }
+
+    .social-btn:hover {
+      background: rgba(255,255,255,0.12);
+      border-color: rgba(255,255,255,0.2);
+    }
+
+    .footer-text {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.45);
+    }
+
+    .footer-text a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-text a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      .auth-card {
+        padding: 30px 24px;
+        border-radius: 20px;
+      }
+      .logo h1 {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+
+  <div class="container">
+    <div class="auth-card">
+      <div class="logo">
+        <div class="logo-icon">🕷️</div>
+        <h1>خوش آمدید</h1>
+        <p>به دنیای تاریک و زیبا وارد شوید</p>
+      </div>
+
+      <div class="tabs">
+        <div class="tab-indicator" id="tabIndicator"></div>
+        <div class="tab active" data-tab="login">ورود</div>
+        <div class="tab" data-tab="signup">ثبت‌نام</div>
+      </div>
+
+      <!-- Login Form -->
+      <div class="form-section active" id="loginForm">
+        <form onsubmit="handleLogin(event)">
+          <div class="form-group">
+            <label>ایمیل یا نام کاربری</label>
+            <input type="text" placeholder="example@email.com" required autocomplete="username">
+          </div>
+          <div class="form-group">
+            <label>رمز عبور</label>
+            <input type="password" id="loginPass" placeholder="••••••••" required autocomplete="current-password">
+            <button type="button" class="password-toggle" onclick="togglePass('loginPass', this)">👁</button>
+          </div>
+          <div class="options">
+            <label class="remember">
+              <input type="checkbox"> مرا به خاطر بسپار
+            </label>
+            <a href="#" class="forgot">فراموشی رمز؟</a>
+          </div>
+          <button type="submit" class="btn btn-primary">ورود به حساب</button>
+        </form>
+
+        <div class="divider"><span>یا ادامه با</span></div>
+
+        <div class="socials">
+          <button class="social-btn" type="button">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+            گوگل
+          </button>
+          <button class="social-btn" type="button">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"/></svg>
+            گیت‌هاب
+          </button>
+        </div>
+      </div>
+
+      <!-- Signup Form -->
+      <div class="form-section" id="signupForm">
+        <form onsubmit="handleSignup(event)">
+          <div class="form-group">
+            <label>نام کامل</label>
+            <input type="text" placeholder="نام و نام خانوادگی" required autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label>ایمیل</label>
+            <input type="email" placeholder="example@email.com" required autocomplete="email">
+          </div>
+          <div class="form-group">
+            <label>رمز عبور</label>
+            <input type="password" id="signupPass" placeholder="حداقل ۸ کاراکتر" required autocomplete="new-password">
+            <button type="button" class="password-toggle" onclick="togglePass('signupPass', this)">👁</button>
+          </div>
+          <div class="form-group">
+            <label>تکرار رمز عبور</label>
+            <input type="password" id="signupPass2" placeholder="رمز عبور را دوباره وارد کنید" required autocomplete="new-password">
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top: 8px;">ایجاد حساب کاربری</button>
+        </form>
+
+        <div class="footer-text">
+          با ثبت‌نام، <a href="#">شرایط استفاده</a> را می‌پذیرید
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ========== Spider Animation (based on meowish / classic canvas spiders) ==========
+    const canvas = document.getElementById('canvas');
+    const ctx = canvas.getContext('2d');
+    const { sin, cos, PI, hypot, min, max } = Math;
+
+    let w, h;
+
+    function many(n, f) {
+      return [...Array(n)].map((_, i) => f(i));
+    }
+
+    function rnd(x = 1, dx = 0) {
+      return Math.random() * x + dx;
+    }
+
+    function lerp(a, b, t) {
+      return a + (b - a) * t;
+    }
+
+    function noise(x, y, t = 101) {
+      let w0 = sin(0.3 * x + 1.4 * t + 2.0 + 2.5 * sin(0.4 * y + -1.3 * t + 1.0));
+      let w1 = sin(0.2 * y + 1.5 * t + 2.8 + 2.3 * sin(0.5 * x + -1.2 * t + 0.5));
+      return w0 + w1;
+    }
+
+    function pt(x, y) {
+      return { x, y };
+    }
+
+    function drawCircle(x, y, r) {
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r, 0, 0, PI * 2);
+      ctx.fill();
+    }
+
+    function drawLine(x0, y0, x1, y1) {
+      ctx.beginPath();
+      ctx.moveTo(x0, y0);
+      many(100, (i) => {
+        i = (i + 1) / 100;
+        let x = lerp(x0, x1, i);
+        let y = lerp(y0, y1, i);
+        let k = noise(x / 5 + x0, y / 5 + y0) * 2;
+        ctx.lineTo(x + k, y + k);
+      });
+      ctx.stroke();
+    }
+
+    function spawn() {
+      const pts = many(333, () => ({
+        x: rnd(innerWidth),
+        y: rnd(innerHeight),
+        len: 0,
+        r: 0
+      }));
+
+      const pts2 = many(9, (i) => ({
+        x: cos((i / 9) * PI * 2),
+        y: sin((i / 9) * PI * 2)
+      }));
+
+      let seed = rnd(100);
+      let tx = rnd(innerWidth);
+      let ty = rnd(innerHeight);
+      let x = rnd(innerWidth);
+      let y = rnd(innerHeight);
+      let kx = rnd(0.5, 0.5);
+      let ky = rnd(0.5, 0.5);
+      let walkRadius = pt(rnd(50, 50), rnd(50, 50));
+      let r = innerWidth / rnd(100, 150);
+
+      function paintPt(pt) {
+        pts2.forEach((pt2) => {
+          if (!pt.len) return;
+          drawLine(
+            lerp(x + pt2.x * r, pt.x, pt.len * pt.len),
+            lerp(y + pt2.y * r, pt.y, pt.len * pt.len),
+            x + pt2.x * r,
+            y + pt2.y * r
+          );
+        });
+        drawCircle(pt.x, pt.y, pt.r);
+      }
+
+      return {
+        follow(mx, my) {
+          tx = mx;
+          ty = my;
+        },
+        tick(t) {
+          const selfMoveX = cos(t * kx + seed) * walkRadius.x;
+          const selfMoveY = sin(t * ky + seed) * walkRadius.y;
+          let fx = tx + selfMoveX;
+          let fy = ty + selfMoveY;
+
+          x += min(innerWidth / 100, (fx - x) / 10);
+          y += min(innerWidth / 100, (fy - y) / 10);
+
+          let i = 0;
+          pts.forEach((pt) => {
+            const dx = pt.x - x,
+                  dy = pt.y - y;
+            const len = hypot(dx, dy);
+            let rr = min(2, innerWidth / len / 5);
+            const increasing = len < innerWidth / 10 && (i++) < 8;
+            let dir = increasing ? 0.1 : -0.1;
+            if (increasing) rr *= 1.5;
+            pt.r = rr;
+            pt.len = max(0, min(pt.len + dir, 1));
+            paintPt(pt);
+          });
+        }
+      };
+    }
+
+    const spiders = many(2, spawn);
+
+    addEventListener('pointermove', (e) => {
+      spiders.forEach(spider => spider.follow(e.clientX, e.clientY));
+    });
+
+    // also support touch
+    addEventListener('touchmove', (e) => {
+      if (e.touches[0]) {
+        spiders.forEach(spider => spider.follow(e.touches[0].clientX, e.touches[0].clientY));
+      }
+    }, { passive: true });
+
+    requestAnimationFrame(function anim(t) {
+      if (w !== innerWidth) w = canvas.width = innerWidth;
+      if (h !== innerHeight) h = canvas.height = innerHeight;
+      ctx.fillStyle = '#000';
+      drawCircle(0, 0, w * 10);
+      ctx.fillStyle = ctx.strokeStyle = '#fff';
+      t /= 1000;
+      spiders.forEach(spider => spider.tick(t));
+      requestAnimationFrame(anim);
+    });
+
+    // ========== UI Logic ==========
+    const tabs = document.querySelectorAll('.tab');
+    const indicator = document.getElementById('tabIndicator');
+    const loginForm = document.getElementById('loginForm');
+    const signupForm = document.getElementById('signupForm');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+
+        if (tab.dataset.tab === 'signup') {
+          indicator.classList.add('signup');
+          loginForm.classList.remove('active');
+          signupForm.classList.add('active');
+        } else {
+          indicator.classList.remove('signup');
+          signupForm.classList.remove('active');
+          loginForm.classList.add('active');
+        }
+      });
+    });
+
+    function togglePass(id, btn) {
+      const input = document.getElementById(id);
+      if (input.type === 'password') {
+        input.type = 'text';
+        btn.textContent = '🙈';
+      } else {
+        input.type = 'password';
+        btn.textContent = '👁';
+      }
+    }
+
+    function handleLogin(e) {
+      e.preventDefault();
+      // اینجا می‌تونی به API وصل کنی
+      alert('ورود با موفقیت شبیه‌سازی شد! 🕷️\n(این فقط دمو است)');
+    }
+
+    function handleSignup(e) {
+      e.preventDefault();
+      const p1 = document.getElementById('signupPass').value;
+      const p2 = document.getElementById('signupPass2').value;
+      if (p1 !== p2) {
+        alert('رمزهای عبور یکسان نیستند!');
+        return;
+      }
+      alert('ثبت‌نام با موفقیت شبیه‌سازی شد! 🕷️\n(این فقط دمو است)');
+    }
+  </script>
+</body>
+</html>

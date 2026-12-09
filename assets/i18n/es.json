@@ -63,7 +63,9 @@
     "future": "Próximos proyectos",
     "store": "Tienda en línea multilingüe Computer Core",
     "storeDescription": "Una tienda en línea de dispositivos digitales con carrito de compras, filtrado y ordenación de productos, cuatro idiomas con soporte de derecha a izquierda y precios en riales en la versión persa.",
-    "storeAria": "Ver la tienda Computer Core"
+    "storeAria": "Ver la tienda Computer Core",
+    "viewAll": "Ver todos los proyectos",
+    "loginAria": "Ver el proyecto de acceso y registro"
   },
   "journey": {
     "label": "04 / MI TRAYECTORIA",
@@ -90,5 +92,24 @@
     "openMenu": "Abrir menú",
     "home": "Página de inicio de Kamran",
     "switchLanguage": "Cambiar idioma"
+  },
+  "projectsPage": {
+    "metaTitle": "Proyectos | Kamran Faizi",
+    "label": "PROYECTOS",
+    "heading": "Todo lo que he construido.",
+    "intro": "Mis proyectos, organizados por categoría. De vez en cuando se añade trabajo nuevo a esta colección.",
+    "all": "Todos",
+    "catStore": "Tiendas en línea",
+    "catLogin": "Páginas de inicio de sesión",
+    "catLanding": "Páginas de aterrizaje",
+    "catDashboard": "Paneles de control",
+    "catApp": "Aplicaciones y herramientas",
+    "emptyTitle": "Próximamente",
+    "emptyText": "Aquí se añadirá un nuevo proyecto.",
+    "back": "Volver al inicio",
+    "spiderAria": "Ver la página de acceso con efecto araña",
+    "spiderTitle": "Página de acceso y registro con efecto araña",
+    "spiderDescription": "Una interfaz oscura con tarjeta de cristal, pestañas de acceso y registro y arañas animadas que siguen el cursor. Solo demostración.",
+    "spiderCredit": "Animación de arañas adaptada de un trabajo de meowish."
   }
 }

@@ -62,7 +62,9 @@
     "future": "今後のプロジェクト",
     "store": "多言語オンラインストア Computer Core",
     "storeDescription": "デジタル機器のオンラインストア。ショッピングカート、商品の絞り込みと並べ替え、右から左への表示に対応した4言語、ペルシア語版ではリアル建ての価格表示を備えています。",
-    "storeAria": "Computer Core ストアを見る"
+    "storeAria": "Computer Core ストアを見る",
+    "viewAll": "すべてのプロジェクトを見る",
+    "loginAria": "ログイン・登録プロジェクトを見る"
   },
   "journey": {
     "label": "04 / 学習の歩み",
@@ -84,5 +86,24 @@
   "footer": {
     "copyright": "進化するためにデザイン。© 2026",
     "backToTop": "トップへ戻る"
+  },
+  "projectsPage": {
+    "metaTitle": "プロジェクト | Kamran Faizi",
+    "label": "プロジェクト",
+    "heading": "これまでに作ったものすべて。",
+    "intro": "プロジェクトをカテゴリ別に整理しています。新しい作品は随時このコレクションに追加されます。",
+    "all": "すべて",
+    "catStore": "オンラインストア",
+    "catLogin": "ログインページ",
+    "catLanding": "ランディングページ",
+    "catDashboard": "ダッシュボード",
+    "catApp": "アプリとツール",
+    "emptyTitle": "近日公開",
+    "emptyText": "ここに新しいプロジェクトが追加されます。",
+    "back": "ホームに戻る",
+    "spiderAria": "クモのエフェクト付きログインページを見る",
+    "spiderTitle": "クモのエフェクト付きログイン・登録ページ",
+    "spiderDescription": "ガラス調のカード、ログインと登録のタブ、カーソルを追いかけるクモのアニメーションを備えたダークなUI。デモ版です。",
+    "spiderCredit": "クモのアニメーションは meowish の作品を改変したものです。"
   }
 }

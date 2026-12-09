@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b09">
+  <meta
+    name="description"
+    content="پروژه‌های کامران فیضی، دسته‌بندی‌شده: فروشگاه‌ها، صفحات ورود و ثبت‌نام و بیشتر."
+  >
+
+  <title>پروژه‌ها | Kamran Faizi</title>
+
+  <link rel="icon" type="image/png" href="assets/images/icon-title.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/projects.css">
+
+  <script src="js/main.js" defer></script>
+  <script src="js/interactions.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/projects.js" defer></script>
+</head>
+
+<body data-title-key="projectsPage.metaTitle">
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <!-- سربرگ سایت -->
+  <header class="site-header">
+
+    <a
+      class="brand"
+      href="index.html"
+      aria-label="صفحه اصلی کامران"
+      data-i18n-aria="ui.home"
+    >
+      <span class="brand-mark">C</span>
+      <span>Kamran Faizi <span class="brand-dot"></span></span>
+    </a>
+
+    <!-- منوی موبایل -->
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="باز کردن منو"
+      aria-expanded="false"
+      data-i18n-aria="ui.openMenu"
+    >
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- منوی اصلی -->
+    <nav class="main-nav" aria-label="منوی اصلی">
+      <a class="nav-link" href="index.html#home" data-i18n="navigation.home">خانه</a>
+      <a class="nav-link" href="index.html#about" data-i18n="navigation.about">درباره من</a>
+      <a class="nav-link" href="index.html#skills" data-i18n="navigation.skills">مهارت‌ها</a>
+      <a class="nav-link active" href="projects.html" aria-current="page" data-i18n="navigation.projects">پروژه‌ها</a>
+      <a class="nav-link" href="index.html#journey" data-i18n="navigation.journey">مسیر من</a>
+      <a class="nav-link" href="index.html#contact" data-i18n="navigation.contact">ارتباط</a>
+    </nav>
+
+    <div class="header-actions">
+
+      <!-- انتخاب زبان -->
+      <div class="language-picker">
+
+        <button
+          class="language-toggle"
+          type="button"
+          aria-label="انتخاب زبان"
+          aria-haspopup="menu"
+          aria-expanded="false"
+          aria-controls="language-menu"
+          data-i18n-aria="ui.selectLanguage"
+        >
+          <span class="language-icon">◎</span>
+          <span class="language-label">فارسی</span>
+          <span class="language-arrow">⌄</span>
+        </button>
+
+        <!-- منوی زبان‌ها -->
+        <div
+          class="language-menu"
+          id="language-menu"
+          role="menu"
+          hidden
+        >
+
+          <!-- فارسی -->
+          <button
+            type="button"
+            class="language-option"
+            data-language="fa"
+            role="menuitemradio"
+            aria-checked="true"
+          >
+            <img src="assets/images/flags/fa.svg" alt="" class="language-flag-svg">
+            <span class="language-flag-emoji">🇮🇷</span>
+            <span>فارسی</span>
+            <span class="language-check">✓</span>
+          </button>
+
+          <!-- انگلیسی -->
+          <button
+            type="button"
+            class="language-option"
+            data-language="en"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/en.svg" alt="" class="language-flag-svg">
+            <span class="language-flag-emoji">🇬🇧</span>
+            <span>English</span>
+            <span class="language-check">✓</span>
+          </button>
+
+          <!-- آلمانی -->
+          <button
+            type="button"
+            class="language-option"
+            data-language="de"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/de.svg" alt="" class="language-flag-svg">
+            <span class="language-flag-emoji">🇩🇪</span>
+            <span>Deutsch</span>
+            <span class="language-check">✓</span>
+          </button>
+
+          <!-- فرانسوی -->
+          <button
+            type="button"
+            class="language-option"
+            data-language="fr"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/fr.svg" alt="" class="language-flag-svg">
+            <span class="language-flag-emoji">🇫🇷</span>
+            <span>Français</span>
+            <span class="language-check">✓</span>
+          </button>
+
+          <!-- اسپانیایی -->
+          <button
+            type="button"
+            class="language-option"
+            data-language="es"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/es.svg" alt="" class="language-flag-svg">
+            <span class="language-flag-emoji">🇪🇸</span>
+            <span>Español</span>
+            <span class="language-check">✓</span>
+          </button>
+
+          <!-- روسی -->
+          <button
+            type="button"
+            class="language-option"
+            data-language="ru"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/ru.svg" alt="" class="language-flag-svg">
+            <span class="language-flag-emoji">🇷🇺</span>
+            <span>Русский</span>
+            <span class="language-check">✓</span>
+          </button>
+
+          <!-- عربی -->
+          <button
+            type="button"
+            class="language-option"
+            data-language="ar"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/ar.svg" alt="" class="language-flag-svg">
+            <span class="language-flag-emoji">🇸🇦</span>
+            <span>العربية</span>
+            <span class="language-check">✓</span>
+          </button>
+
+          <!-- چینی -->
+          <button
+            type="button"
+            class="language-option"
+            data-language="zh"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/zh.svg" alt="" class="language-flag-svg">
+            <span class="language-flag-emoji">🇨🇳</span>
+            <span>中文</span>
+            <span class="language-check">✓</span>
+          </button>
+
+          <!-- ژاپنی -->
+          <button
+            type="button"
+            class="language-option"
+            data-language="ja"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/ja.svg" alt="" class="language-flag-svg">
+            <span class="language-flag-emoji">🇯🇵</span>
+            <span>日本語</span>
+            <span class="language-check">✓</span>
+          </button>
+
+          <!-- کره‌ای -->
+          <button
+            type="button"
+            class="language-option"
+            data-language="ko"
+            role="menuitemradio"
+            aria-checked="false"
+          >
+            <img src="assets/images/flags/ko.svg" alt="" class="language-flag-svg">
+            <span class="language-flag-emoji">🇰🇷</span>
+            <span>한국어</span>
+            <span class="language-check">✓</span>
+          </button>
+
+        </div>
+      </div>
+
+      <a
+        class="theme-mark"
+        href="#"
+        aria-label="بازگشت به بالا"
+        data-i18n-aria="footer.backToTop"
+      >↗</a>
+
+    </div>
+
+  </header>
+
+  <main class="section-shell projects-page">
+
+    <!-- سرتیتر صفحه -->
+    <div class="projects-hero">
+
+      <a class="back-link" href="index.html">
+        <span class="back-arrow">←</span>
+        <span data-i18n="projectsPage.back">بازگشت به صفحه اصلی</span>
+      </a>
+
+      <span class="section-label" data-i18n="projectsPage.label">پروژه‌ها</span>
+
+      <h1 data-i18n="projectsPage.heading">همه‌ی چیزهایی که ساخته‌ام.</h1>
+
+      <p data-i18n="projectsPage.intro">
+        پروژه‌هایم بر اساس دسته‌بندی؛ هر چند وقت یک‌بار چیز تازه‌ای به این مجموعه اضافه می‌شود.
+      </p>
+
+    </div>
+
+    <!-- فیلتر دسته‌بندی -->
+    <div class="filter-bar" role="group" aria-label="Categories">
+      <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true" data-i18n="projectsPage.all">همه</button>
+      <button class="filter-chip" type="button" data-filter="store" aria-pressed="false" data-i18n="projectsPage.catStore">فروشگاهی</button>
+      <button class="filter-chip" type="button" data-filter="login" aria-pressed="false" data-i18n="projectsPage.catLogin">صفحات ورود و ثبت‌نام</button>
+      <button class="filter-chip" type="button" data-filter="landing" aria-pressed="false" data-i18n="projectsPage.catLanding">صفحات معرفی</button>
+      <button class="filter-chip" type="button" data-filter="dashboard" aria-pressed="false" data-i18n="projectsPage.catDashboard">داشبوردها</button>
+      <button class="filter-chip" type="button" data-filter="app" aria-pressed="false" data-i18n="projectsPage.catApp">برنامه‌ها و ابزارها</button>
+    </div>
+
+    <!-- دسته: فروشگاهی -->
+    <section class="cat-section" data-category="store">
+
+      <header class="cat-head reveal">
+        <span class="cat-icon">◈</span>
+        <h2 data-i18n="projectsPage.catStore">فروشگاهی</h2>
+        <span class="cat-count" data-count></span>
+        <span class="cat-line"></span>
+      </header>
+
+      <div class="pgrid">
+        <article class="pcard reveal">
+
+          <a class="pcard-thumb" href="https://cumrunfaizi-commits.github.io/computer-core/" target="_blank" rel="noopener noreferrer" aria-label="فروشگاه آنلاین چندزبانه Computer Core" data-i18n-aria="projects.storeAria">
+            <img src="assets/images/projects/computer-core.jpg" alt="" width="1280" height="720" loading="lazy">
+            <span class="pcard-open">
+              <span data-i18n="projects.viewLive">مشاهده نسخه زنده</span>
+              <span>↗</span>
+            </span>
+          </a>
+
+          <div class="pcard-body">
+
+            <span class="project-status pcard-status">
+              <span></span>
+              <span data-i18n="projects.completed">تکمیل‌شده</span>
+            </span>
+
+            <h3 data-i18n="projects.store">فروشگاه آنلاین چندزبانه Computer Core</h3>
+
+            <p data-i18n="projects.storeDescription">فروشگاه آنلاین لوازم دیجیتال با سبد خرید، فیلتر و مرتب‌سازی محصولات، پشتیبانی از چهار زبان و چیدمان راست‌به‌چپ، و نمایش قیمت به ریال در نسخه فارسی.</p>
+
+            <div class="project-tech">
+              <span>React</span>
+              <span>Vite</span>
+              <span>React Router</span>
+              <span>i18n</span>
+            </div>
+
+            <div class="project-actions">
+              <a class="project-link project-link-primary" href="https://cumrunfaizi-commits.github.io/computer-core/" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="projects.view">مشاهده پروژه</span>
+                <span>↗</span>
+              </a>
+              <a class="project-link project-link-secondary" href="https://github.com/cumrunfaizi-commits/computer-core" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="projects.source">کدهای منبع</span>
+                <span>⌘</span>
+              </a>
+            </div>
+
+          </div>
+
+        </article>
+        <article class="pcard pcard-empty">
+          <span class="pcard-plus">+</span>
+          <strong data-i18n="projectsPage.emptyTitle">به‌زودی</strong>
+          <span data-i18n="projectsPage.emptyText">پروژه‌ی جدید اینجا اضافه می‌شود.</span>
+        </article>
+      </div>
+
+    </section>
+
+    <!-- دسته: صفحات ورود و ثبت‌نام -->
+    <section class="cat-section" data-category="login">
+
+      <header class="cat-head reveal">
+        <span class="cat-icon">⌘</span>
+        <h2 data-i18n="projectsPage.catLogin">صفحات ورود و ثبت‌نام</h2>
+        <span class="cat-count" data-count></span>
+        <span class="cat-line"></span>
+      </header>
+
+      <div class="pgrid">
+        <article class="pcard reveal">
+
+          <a class="pcard-thumb" href="https://cumrunfaizi-commits.github.io/my-website/login/index.html" target="_blank" rel="noopener noreferrer" aria-label="طراحی رابط کاربری ورود و ثبت‌نام" data-i18n-aria="projects.loginAria">
+            <img src="assets/images/projects/login-glass.jpg" alt="" width="1280" height="720" loading="lazy">
+            <span class="pcard-open">
+              <span data-i18n="projects.viewLive">مشاهده نسخه زنده</span>
+              <span>↗</span>
+            </span>
+          </a>
+
+          <div class="pcard-body">
+
+            <span class="project-status pcard-status">
+              <span></span>
+              <span data-i18n="projects.completed">تکمیل‌شده</span>
+            </span>
+
+            <h3 data-i18n="projects.login">طراحی رابط کاربری ورود و ثبت‌نام</h3>
+
+            <p data-i18n="projects.loginDescription">طراحی یک رابط کاربری مدرن برای ورود و ایجاد حساب کاربری، با تمرکز بر سادگی، تجربه کاربری و جزئیات بصری.</p>
+
+            <div class="project-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="project-actions">
+              <a class="project-link project-link-primary" href="https://cumrunfaizi-commits.github.io/my-website/login/index.html" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="projects.view">مشاهده پروژه</span>
+                <span>↗</span>
+              </a>
+              <a class="project-link project-link-secondary" href="https://github.com/cumrunfaizi-commits/my-website" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="projects.source">کدهای منبع</span>
+                <span>⌘</span>
+              </a>
+            </div>
+
+          </div>
+
+        </article>
+
+        <article class="pcard reveal">
+
+          <a class="pcard-thumb" href="login-spider/index.html" aria-label="صفحه ورود و ثبت‌نام با افکت عنکبوت" data-i18n-aria="projectsPage.spiderAria">
+            <img src="assets/images/projects/login-spider.jpg" alt="" width="1280" height="720" loading="lazy">
+            <span class="pcard-open">
+              <span data-i18n="projects.viewLive">مشاهده نسخه زنده</span>
+              <span>↗</span>
+            </span>
+          </a>
+
+          <div class="pcard-body">
+
+            <span class="project-status pcard-status">
+              <span></span>
+              <span data-i18n="projects.completed">تکمیل‌شده</span>
+            </span>
+
+            <h3 data-i18n="projectsPage.spiderTitle">صفحه ورود و ثبت‌نام با افکت عنکبوت</h3>
+
+            <p data-i18n="projectsPage.spiderDescription">رابط کاربری تاریک با کارت شیشه‌ای، تب‌های ورود و ثبت‌نام و انیمیشن عنکبوت‌هایی که با موس حرکت می‌کنند. فقط نسخه نمایشی است.</p>
+
+            <p class="pcard-credit" data-i18n="projectsPage.spiderCredit">انیمیشن عنکبوت اقتباس‌شده از کار meowish است.</p>
+
+            <div class="project-tech">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Canvas</span>
+            </div>
+
+            <div class="project-actions">
+              <a class="project-link project-link-primary" href="login-spider/index.html">
+                <span data-i18n="projects.view">مشاهده پروژه</span>
+                <span>↗</span>
+              </a>
+              <a class="project-link project-link-secondary" href="https://github.com/cumrunfaizi-commits/my-website/tree/main/login-spider" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="projects.source">کدهای منبع</span>
+                <span>⌘</span>
+              </a>
+            </div>
+
+          </div>
+
+        </article>
+        <article class="pcard pcard-empty">
+          <span class="pcard-plus">+</span>
+          <strong data-i18n="projectsPage.emptyTitle">به‌زودی</strong>
+          <span data-i18n="projectsPage.emptyText">پروژه‌ی جدید اینجا اضافه می‌شود.</span>
+        </article>
+      </div>
+
+    </section>
+
+    <!-- دسته: صفحات معرفی -->
+    <section class="cat-section" data-category="landing">
+
+      <header class="cat-head reveal">
+        <span class="cat-icon">✦</span>
+        <h2 data-i18n="projectsPage.catLanding">صفحات معرفی</h2>
+        <span class="cat-count" data-count></span>
+        <span class="cat-line"></span>
+      </header>
+
+      <div class="pgrid">
+        <article class="pcard pcard-empty">
+          <span class="pcard-plus">+</span>
+          <strong data-i18n="projectsPage.emptyTitle">به‌زودی</strong>
+          <span data-i18n="projectsPage.emptyText">پروژه‌ی جدید اینجا اضافه می‌شود.</span>
+        </article>
+      </div>
+
+    </section>
+
+    <!-- دسته: داشبوردها -->
+    <section class="cat-section" data-category="dashboard">
+
+      <header class="cat-head reveal">
+        <span class="cat-icon">◉</span>
+        <h2 data-i18n="projectsPage.catDashboard">داشبوردها</h2>
+        <span class="cat-count" data-count></span>
+        <span class="cat-line"></span>
+      </header>
+
+      <div class="pgrid">
+        <article class="pcard pcard-empty">
+          <span class="pcard-plus">+</span>
+          <strong data-i18n="projectsPage.emptyTitle">به‌زودی</strong>
+          <span data-i18n="projectsPage.emptyText">پروژه‌ی جدید اینجا اضافه می‌شود.</span>
+        </article>
+      </div>
+
+    </section>
+
+    <!-- دسته: برنامه‌ها و ابزارها -->
+    <section class="cat-section" data-category="app">
+
+      <header class="cat-head reveal">
+        <span class="cat-icon">⌁</span>
+        <h2 data-i18n="projectsPage.catApp">برنامه‌ها و ابزارها</h2>
+        <span class="cat-count" data-count></span>
+        <span class="cat-line"></span>
+      </header>
+
+      <div class="pgrid">
+        <article class="pcard pcard-empty">
+          <span class="pcard-plus">+</span>
+          <strong data-i18n="projectsPage.emptyTitle">به‌زودی</strong>
+          <span data-i18n="projectsPage.emptyText">پروژه‌ی جدید اینجا اضافه می‌شود.</span>
+        </article>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- پابرگ -->
+  <footer class="site-footer section-shell">
+
+    <a
+      class="brand"
+      href="index.html"
+      aria-label="صفحه اصلی کامران"
+      data-i18n-aria="ui.home"
+    >
+      <span class="brand-mark">C</span>
+      <span>Kamran Faizi <span class="brand-dot"></span></span>
+    </a>
+
+    <span data-i18n="footer.copyright">
+      طراحی‌شده برای تکامل. © ۲۰۲۶
+    </span>
+
+    <a
+      href="#"
+      class="back-top"
+      aria-label="بازگشت به بالای صفحه"
+      data-i18n-aria="footer.backToTop"
+    >↑</a>
+
+  </footer>
+
+</body>
+</html>

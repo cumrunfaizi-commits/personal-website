@@ -139,7 +139,7 @@
     // عنوان صفحه
     if (title) {
       title.textContent =
-        getTranslation('site.title') || title.textContent;
+        getTranslation(document.body.dataset.titleKey || 'site.title') || title.textContent;
     }
 
     // توضیحات صفحه

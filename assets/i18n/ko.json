@@ -62,7 +62,9 @@
     "future": "미래 프로젝트",
     "store": "다국어 온라인 스토어 Computer Core",
     "storeDescription": "장바구니, 상품 필터링 및 정렬, 오른쪽에서 왼쪽 표기를 지원하는 4개 언어, 페르시아어 버전의 리알 가격 표시를 갖춘 디지털 기기 온라인 스토어입니다.",
-    "storeAria": "Computer Core 스토어 보기"
+    "storeAria": "Computer Core 스토어 보기",
+    "viewAll": "모든 프로젝트 보기",
+    "loginAria": "로그인·회원가입 프로젝트 보기"
   },
   "journey": {
     "label": "04 / 학습 여정",
@@ -84,5 +86,24 @@
   "footer": {
     "copyright": "진화를 위해 디자인되었습니다. © 2026",
     "backToTop": "맨 위로 이동"
+  },
+  "projectsPage": {
+    "metaTitle": "프로젝트 | Kamran Faizi",
+    "label": "프로젝트",
+    "heading": "제가 만든 모든 것.",
+    "intro": "프로젝트를 카테고리별로 정리했습니다. 새로운 작업이 수시로 이 컬렉션에 추가됩니다.",
+    "all": "전체",
+    "catStore": "온라인 스토어",
+    "catLogin": "로그인 페이지",
+    "catLanding": "랜딩 페이지",
+    "catDashboard": "대시보드",
+    "catApp": "앱 및 도구",
+    "emptyTitle": "곧 공개",
+    "emptyText": "새 프로젝트가 여기에 추가됩니다.",
+    "back": "홈으로 돌아가기",
+    "spiderAria": "거미 효과 로그인 페이지 보기",
+    "spiderTitle": "거미 효과가 있는 로그인·회원가입 페이지",
+    "spiderDescription": "유리 카드, 로그인·회원가입 탭, 커서를 따라다니는 거미 애니메이션이 있는 다크 UI입니다. 데모 전용입니다.",
+    "spiderCredit": "거미 애니메이션은 meowish의 작업을 응용했습니다."
   }
 }

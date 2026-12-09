@@ -63,7 +63,9 @@
     "future": "Projets à venir",
     "store": "Boutique en ligne multilingue Computer Core",
     "storeDescription": "Une boutique en ligne d'appareils numériques avec panier, filtrage et tri des produits, quatre langues avec prise en charge de la lecture de droite à gauche, et des prix en rials dans la version persane.",
-    "storeAria": "Voir la boutique Computer Core"
+    "storeAria": "Voir la boutique Computer Core",
+    "viewAll": "Voir tous les projets",
+    "loginAria": "Voir le projet de connexion et d'inscription"
   },
   "journey": {
     "label": "04 / MON PARCOURS",
@@ -90,5 +92,24 @@
     "openMenu": "Ouvrir le menu",
     "home": "Page d'accueil de Kamran",
     "switchLanguage": "Changer de langue"
+  },
+  "projectsPage": {
+    "metaTitle": "Projets | Kamran Faizi",
+    "label": "PROJETS",
+    "heading": "Tout ce que j'ai construit.",
+    "intro": "Mes projets, classés par catégorie. De nouveaux travaux sont ajoutés de temps en temps à cette collection.",
+    "all": "Tous",
+    "catStore": "Boutiques en ligne",
+    "catLogin": "Pages de connexion",
+    "catLanding": "Pages de présentation",
+    "catDashboard": "Tableaux de bord",
+    "catApp": "Applications et outils",
+    "emptyTitle": "Bientôt disponible",
+    "emptyText": "Un nouveau projet sera ajouté ici.",
+    "back": "Retour à l'accueil",
+    "spiderAria": "Voir la page de connexion avec effet araignée",
+    "spiderTitle": "Page de connexion et d'inscription avec effet araignée",
+    "spiderDescription": "Une interface sombre avec carte en verre, onglets de connexion et d'inscription, et des araignées animées qui suivent le curseur. Démo uniquement.",
+    "spiderCredit": "Animation d'araignées adaptée d'un travail de meowish."
   }
 }
