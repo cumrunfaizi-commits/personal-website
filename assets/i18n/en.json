@@ -59,7 +59,10 @@
     "view": "View Project",
     "source": "Source Code",
     "continue": "Continue Exploring",
-    "future": "Future Projects"
+    "future": "Future Projects",
+    "store": "Computer Core Multilingual Online Store",
+    "storeDescription": "An online store for digital devices with a shopping cart, product filtering and sorting, four languages with right-to-left support, and prices shown in Rial in the Persian version.",
+    "storeAria": "View the Computer Core store"
   },
   "journey": {
     "label": "04 / LEARNING JOURNEY",

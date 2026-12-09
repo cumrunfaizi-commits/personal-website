@@ -60,7 +60,10 @@
     "view": "Ver proyecto",
     "source": "Código fuente",
     "continue": "El camino continúa",
-    "future": "Próximos proyectos"
+    "future": "Próximos proyectos",
+    "store": "Tienda en línea multilingüe Computer Core",
+    "storeDescription": "Una tienda en línea de dispositivos digitales con carrito de compras, filtrado y ordenación de productos, cuatro idiomas con soporte de derecha a izquierda y precios en riales en la versión persa.",
+    "storeAria": "Ver la tienda Computer Core"
   },
   "journey": {
     "label": "04 / MI TRAYECTORIA",

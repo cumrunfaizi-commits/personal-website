@@ -59,7 +59,10 @@
     "view": "查看项目",
     "source": "源代码",
     "continue": "继续探索",
-    "future": "未来项目"
+    "future": "未来项目",
+    "store": "Computer Core 多语言在线商店",
+    "storeDescription": "一家数码产品在线商店，具备购物车、商品筛选与排序、四种语言及从右到左排版支持，波斯语版本以里亚尔显示价格。",
+    "storeAria": "查看 Computer Core 商店"
   },
   "journey": {
     "label": "04 / 学习历程",

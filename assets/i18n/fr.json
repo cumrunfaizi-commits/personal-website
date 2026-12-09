@@ -60,7 +60,10 @@
     "view": "Voir le projet",
     "source": "Code source",
     "continue": "L'aventure continue",
-    "future": "Projets à venir"
+    "future": "Projets à venir",
+    "store": "Boutique en ligne multilingue Computer Core",
+    "storeDescription": "Une boutique en ligne d'appareils numériques avec panier, filtrage et tri des produits, quatre langues avec prise en charge de la lecture de droite à gauche, et des prix en rials dans la version persane.",
+    "storeAria": "Voir la boutique Computer Core"
   },
   "journey": {
     "label": "04 / MON PARCOURS",

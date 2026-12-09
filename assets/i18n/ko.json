@@ -59,7 +59,10 @@
     "view": "프로젝트 보기",
     "source": "소스 코드",
     "continue": "계속 탐색하기",
-    "future": "미래 프로젝트"
+    "future": "미래 프로젝트",
+    "store": "다국어 온라인 스토어 Computer Core",
+    "storeDescription": "장바구니, 상품 필터링 및 정렬, 오른쪽에서 왼쪽 표기를 지원하는 4개 언어, 페르시아어 버전의 리알 가격 표시를 갖춘 디지털 기기 온라인 스토어입니다.",
+    "storeAria": "Computer Core 스토어 보기"
   },
   "journey": {
     "label": "04 / 학습 여정",

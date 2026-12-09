@@ -60,7 +60,10 @@
     "view": "Projekt ansehen",
     "source": "Quellcode",
     "continue": "Die Reise geht weiter",
-    "future": "Zukünftige Projekte"
+    "future": "Zukünftige Projekte",
+    "store": "Mehrsprachiger Online-Shop Computer Core",
+    "storeDescription": "Ein Online-Shop für digitale Geräte mit Warenkorb, Produktfilter und Sortierung, vier Sprachen mit Rechts-nach-links-Unterstützung und Preisen in Rial in der persischen Version.",
+    "storeAria": "Computer-Core-Shop ansehen"
   },
   "journey": {
     "label": "04 / MEIN WEG",

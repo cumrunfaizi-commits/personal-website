@@ -1244,7 +1244,7 @@ transition: all 0.3s ease;
   color: #55b5ff;
 }
 
-.project-status span {
+.project-status span:first-child {
   width: 7px;
   height: 7px;
 
@@ -1445,4 +1445,33 @@ html[lang="en"] body {
     flex-shrink: 0;
   }
 
+}
+
+/* =========================================
+   پروژه دوم: تصویر فروشگاه Computer Core
+========================================= */
+
+/* چیدمان معکوس برای تنوع بصری */
+.project-feature-alt {
+  grid-template-columns: 0.85fr 1.15fr;
+}
+
+.project-feature-alt .project-visual {
+  order: 2;
+}
+
+.project-feature-alt .project-browser {
+  min-height: 0;
+}
+
+.store-screenshot {
+  display: block;
+  width: 100%;
+  height: auto;
+
+  transition: transform 0.6s ease;
+}
+
+.project-visual:hover .store-screenshot {
+  transform: scale(1.03);
 }
