@@ -25,7 +25,7 @@
   "about": {
     "label": "01 / 소개",
     "heading": "호기심이 모든 것을 움직입니다.",
-    "description": "저는 Kamran입니다. 기술과 창작, 새로운 시도를 좋아합니다. 사물이 작동하는 원리를 알아보고, 아이디어를 연결하며, 호기심을 실제 프로젝트로 발전시키는 것을 즐깁니다.",
+    "description": "저는 Kamran입니다. 속도와 드라이브를 좋아합니다. 하지만 그 이상으로 프로그래밍, 새로운 아이디어 제안, 문제 해결에 열정을 가지고 있습니다.",
     "secondary": "이 웹사이트는 저의 경험과 성장, 그리고 제가 만드는 것들을 담아내는 공간입니다.",
     "curiosity": "호기심",
     "problem": "문제 해결",
@@ -64,15 +64,47 @@
     "storeDescription": "장바구니, 상품 필터링 및 정렬, 오른쪽에서 왼쪽 표기를 지원하는 4개 언어, 페르시아어 버전의 리알 가격 표시를 갖춘 디지털 기기 온라인 스토어입니다.",
     "storeAria": "Computer Core 스토어 보기",
     "viewAll": "모든 프로젝트 보기",
-    "loginAria": "로그인·회원가입 프로젝트 보기"
+    "loginAria": "로그인·회원가입 프로젝트 보기",
+    "enter": "이 섹션으로 이동",
+    "catStoreDesc": "온라인 쇼핑몰 및 전자상거래 프로젝트",
+    "catLoginDesc": "로그인, 회원가입, 인증 화면 디자인",
+    "catSingleDesc": "애니메이션과 시각 효과를 담은 창의적인 원페이지 디자인",
+    "catMedicalDesc": "클리닉과 의료 기관을 위한 웹사이트"
+  },
+  "github": {
+    "label": "04 / GITHUB 활동",
+    "heading": "지금 GitHub에서 일어나고 있는 일.",
+    "intro": "제 GitHub 계정의 공개 활동을 실시간으로 보여줍니다.",
+    "viewProfile": "프로필 보기 ↗",
+    "repos": "저장소",
+    "followers": "팔로워",
+    "following": "팔로잉",
+    "live": "실시간",
+    "loading": "활동을 불러오는 중…",
+    "error": "활동을 불러올 수 없습니다. 잠시 후 다시 시도해 주세요.",
+    "empty": "최근 공개 활동이 없습니다.",
+    "updated": "마지막 업데이트",
+    "push": "{repo}에 푸시",
+    "createRepo": "저장소 {repo} 생성",
+    "createBranch": "{repo}에 브랜치 생성",
+    "createTag": "{repo}에 태그 생성",
+    "delete": "{repo}에서 브랜치 또는 태그 삭제",
+    "star": "{repo}에 별표 추가",
+    "fork": "{repo} 포크",
+    "issue": "{repo}의 이슈 활동",
+    "pr": "{repo}의 풀 리퀘스트 활동",
+    "comment": "{repo}에 댓글 작성",
+    "release": "{repo}에 릴리스 게시",
+    "public": "{repo}를 공개로 전환",
+    "other": "{repo}의 활동"
   },
   "journey": {
-    "label": "04 / 학습 여정",
+    "label": "05 / 학습 여정",
     "heading": "매일 어제보다 한 걸음 더.",
     "description": "끊임없이 배우고, 만들고, 발전합니다."
   },
   "contact": {
-    "label": "05 / 연락하기",
+    "label": "06 / 연락하기",
     "heading": "좋은 아이디어가 있나요?",
     "description": "보내주세요. 함께 앞으로 나아가 봅시다.",
     "button": "메시지 보내기",
@@ -104,6 +136,15 @@
     "spiderAria": "거미 효과 로그인 페이지 보기",
     "spiderTitle": "거미 효과가 있는 로그인·회원가입 페이지",
     "spiderDescription": "유리 카드, 로그인·회원가입 탭, 커서를 따라다니는 거미 애니메이션이 있는 다크 UI입니다. 데모 전용입니다.",
-    "spiderCredit": "거미 애니메이션은 meowish의 작업을 응용했습니다."
+    "spiderCredit": "거미 애니메이션은 meowish의 작업을 응용했습니다.",
+    "catSingle": "멋진 원페이지 사이트",
+    "catMedical": "의료 웹사이트",
+    "clockTitle": "스파이더 시계",
+    "clockDescription": "거미와 거미줄 무늬 톱니바퀴가 나오는, 실제 시간을 보여주는 원페이지 애니메이션 시계입니다.",
+    "clockCredit": "시계 원본 디자인은 piyushSoni의 작품입니다.",
+    "clockAria": "스파이더 시계 보기",
+    "medicalTitle": "Salamat-No 클리닉 웹사이트",
+    "medicalDescription": "전문 진료, 의료진, 회원가입, 온라인 예약을 소개하는 클리닉 웹사이트입니다.",
+    "medicalAria": "Salamat-No 클리닉 웹사이트 보기"
   }
 }

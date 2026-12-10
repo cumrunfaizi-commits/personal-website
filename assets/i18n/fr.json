@@ -26,7 +26,7 @@
   "about": {
     "label": "01 / À PROPOS",
     "heading": "La curiosité est le moteur de toute chose.",
-    "description": "Je suis Kamran, passionné par la technologie, la création et l'expérimentation. J'aime comprendre comment les choses fonctionnent, relier les idées et transformer la curiosité en projets concrets.",
+    "description": "Je suis Kamran — passionné de vitesse et de conduite. Mais au-delà, je m'intéresse à la programmation, aux idées nouvelles et à la résolution de problèmes.",
     "secondary": "Ce site est un espace vivant consacré à mes expériences, mes progrès et mes créations.",
     "curiosity": "Curiosité",
     "problem": "Élevée",
@@ -65,15 +65,47 @@
     "storeDescription": "Une boutique en ligne d'appareils numériques avec panier, filtrage et tri des produits, quatre langues avec prise en charge de la lecture de droite à gauche, et des prix en rials dans la version persane.",
     "storeAria": "Voir la boutique Computer Core",
     "viewAll": "Voir tous les projets",
-    "loginAria": "Voir le projet de connexion et d'inscription"
+    "loginAria": "Voir le projet de connexion et d'inscription",
+    "enter": "Entrer dans cette section",
+    "catStoreDesc": "Boutiques en ligne et projets e-commerce",
+    "catLoginDesc": "Interfaces de connexion, d'inscription et d'authentification",
+    "catSingleDesc": "Pages uniques créatives avec animations et effets visuels",
+    "catMedicalDesc": "Sites pour cliniques et centres de santé"
+  },
+  "github": {
+    "label": "04 / ACTIVITÉ GITHUB",
+    "heading": "Ce qui se passe sur GitHub en ce moment.",
+    "intro": "L'activité publique de mon compte GitHub, en direct.",
+    "viewProfile": "Voir le profil ↗",
+    "repos": "Dépôts",
+    "followers": "Abonnés",
+    "following": "Abonnements",
+    "live": "En direct",
+    "loading": "Chargement de l'activité…",
+    "error": "Impossible de charger l'activité. Réessayez plus tard.",
+    "empty": "Aucune activité publique récente.",
+    "updated": "Dernière mise à jour",
+    "push": "Push vers {repo}",
+    "createRepo": "Dépôt {repo} créé",
+    "createBranch": "Branche créée dans {repo}",
+    "createTag": "Tag créé dans {repo}",
+    "delete": "Branche ou tag supprimé dans {repo}",
+    "star": "{repo} ajouté aux favoris",
+    "fork": "{repo} forké",
+    "issue": "Activité sur les tickets de {repo}",
+    "pr": "Activité sur les pull requests de {repo}",
+    "comment": "Commentaire dans {repo}",
+    "release": "Version publiée dans {repo}",
+    "public": "{repo} rendu public",
+    "other": "Activité dans {repo}"
   },
   "journey": {
-    "label": "04 / MON PARCOURS",
+    "label": "05 / MON PARCOURS",
     "heading": "Chaque jour, un pas de plus qu'hier.",
     "description": "Toujours créer, apprendre et progresser."
   },
   "contact": {
-    "label": "05 / RESTONS EN CONTACT",
+    "label": "06 / RESTONS EN CONTACT",
     "heading": "Une idée ? Envoyez-la-moi. Réalisons-la ensemble.",
     "description": "Restons en contact et donnons vie à de nouvelles idées.",
     "button": "Envoyer un message",
@@ -110,6 +142,15 @@
     "spiderAria": "Voir la page de connexion avec effet araignée",
     "spiderTitle": "Page de connexion et d'inscription avec effet araignée",
     "spiderDescription": "Une interface sombre avec carte en verre, onglets de connexion et d'inscription, et des araignées animées qui suivent le curseur. Démo uniquement.",
-    "spiderCredit": "Animation d'araignées adaptée d'un travail de meowish."
+    "spiderCredit": "Animation d'araignées adaptée d'un travail de meowish.",
+    "catSingle": "One-pages captivantes",
+    "catMedical": "Sites médicaux",
+    "clockTitle": "Horloge araignée",
+    "clockDescription": "Une horloge animée sur une seule page, avec une araignée et des engrenages en toile, qui affiche l'heure réelle.",
+    "clockCredit": "Concept d'horloge original de piyushSoni.",
+    "clockAria": "Voir l'horloge araignée",
+    "medicalTitle": "Site de la clinique Salamat-No",
+    "medicalDescription": "Site d'une clinique présentant ses services spécialisés, ses médecins, l'inscription et la prise de rendez-vous en ligne.",
+    "medicalAria": "Voir le site de la clinique Salamat-No"
   }
 }

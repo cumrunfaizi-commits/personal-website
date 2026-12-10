@@ -38,6 +38,17 @@
 
   updateCounts();
 
+  // باز شدن مستقیم یک دسته از روی لینک (مثلاً projects.html#store)
+  function applyHash() {
+    const key = decodeURIComponent(location.hash.slice(1));
+    const valid = Array.from(chips).some((chip) => chip.dataset.filter === key);
+
+    applyFilter(valid ? key : 'all');
+  }
+
+  applyHash();
+  window.addEventListener('hashchange', applyHash);
+
   // با تغییر زبان، ارقام هم به‌روزرسانی می‌شوند
   new MutationObserver(updateCounts).observe(document.documentElement, {
     attributes: true,

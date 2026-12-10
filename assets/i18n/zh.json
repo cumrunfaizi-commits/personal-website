@@ -25,7 +25,7 @@
   "about": {
     "label": "01 / 关于我",
     "heading": "好奇心驱动一切。",
-    "description": "我叫 Kamran，热爱科技、创造与探索。我喜欢了解事物的运作方式，将不同想法联系起来，并把好奇心转化为真实的项目。",
+    "description": "我是 Kamran，热爱速度和驾驶。除此之外，我对编程、提出新想法和解决问题也充满热情。",
     "secondary": "这个网站记录着我的经历、成长，以及我创造的各种作品。",
     "curiosity": "好奇心",
     "problem": "解决问题",
@@ -64,15 +64,47 @@
     "storeDescription": "一家数码产品在线商店，具备购物车、商品筛选与排序、四种语言及从右到左排版支持，波斯语版本以里亚尔显示价格。",
     "storeAria": "查看 Computer Core 商店",
     "viewAll": "查看全部项目",
-    "loginAria": "查看登录与注册项目"
+    "loginAria": "查看登录与注册项目",
+    "enter": "进入此分类",
+    "catStoreDesc": "网上商店与电子商务项目",
+    "catLoginDesc": "登录、注册与身份验证界面设计",
+    "catSingleDesc": "带有动画与视觉特效的创意单页设计",
+    "catMedicalDesc": "诊所与医疗机构网站"
+  },
+  "github": {
+    "label": "04 / GITHUB 动态",
+    "heading": "GitHub 上此刻正在发生的事。",
+    "intro": "我的 GitHub 账号的公开动态，实时更新。",
+    "viewProfile": "查看主页 ↗",
+    "repos": "仓库",
+    "followers": "关注者",
+    "following": "关注中",
+    "live": "实时",
+    "loading": "正在加载动态…",
+    "error": "无法加载动态，请稍后再试。",
+    "empty": "暂无近期公开动态。",
+    "updated": "最后更新",
+    "push": "推送到 {repo}",
+    "createRepo": "创建仓库 {repo}",
+    "createBranch": "在 {repo} 创建分支",
+    "createTag": "在 {repo} 创建标签",
+    "delete": "在 {repo} 删除分支或标签",
+    "star": "收藏了 {repo}",
+    "fork": "复刻了 {repo}",
+    "issue": "{repo} 的议题动态",
+    "pr": "{repo} 的拉取请求动态",
+    "comment": "在 {repo} 发表评论",
+    "release": "在 {repo} 发布新版本",
+    "public": "将 {repo} 设为公开",
+    "other": "{repo} 中的动态"
   },
   "journey": {
-    "label": "04 / 学习历程",
+    "label": "05 / 学习历程",
     "heading": "每天都比昨天更进一步。",
     "description": "不断学习、创造与进步。"
   },
   "contact": {
-    "label": "05 / 联系我",
+    "label": "06 / 联系我",
     "heading": "有一个好想法吗？",
     "description": "告诉我，让我们一起向前迈进。",
     "button": "发送消息",
@@ -104,6 +136,15 @@
     "spiderAria": "查看带蜘蛛特效的登录页",
     "spiderTitle": "带蜘蛛特效的登录与注册页",
     "spiderDescription": "深色界面，包含玻璃质感卡片、登录与注册标签页，以及跟随光标移动的蜘蛛动画。仅为演示版本。",
-    "spiderCredit": "蜘蛛动画改编自 meowish 的作品。"
+    "spiderCredit": "蜘蛛动画改编自 meowish 的作品。",
+    "catSingle": "惊艳的单页网站",
+    "catMedical": "医疗网站",
+    "clockTitle": "蜘蛛时钟",
+    "clockDescription": "一个单页动画时钟，带有蜘蛛和蛛网齿轮，显示真实时间。",
+    "clockCredit": "时钟原创设计来自 piyushSoni。",
+    "clockAria": "查看蜘蛛时钟",
+    "medicalTitle": "Salamat-No 诊所网站",
+    "medicalDescription": "展示专科服务、医生、注册和在线预约的诊所网站。",
+    "medicalAria": "查看 Salamat-No 诊所网站"
   }
 }

@@ -26,7 +26,7 @@
   "about": {
     "label": "01 / ÜBER MICH",
     "heading": "Neugier ist die treibende Kraft hinter allem.",
-    "description": "Ich bin Kamran und interessiere mich für Technologie, Entwicklung und Experimente. Ich entdecke gerne, wie Dinge funktionieren, verbinde Ideen und verwandle Neugier in echte Projekte.",
+    "description": "Ich bin Kamran – ich liebe Geschwindigkeit und Autofahren. Aber darüber hinaus begeistere ich mich für Programmierung, neue Ideen und das Lösen von Problemen.",
     "secondary": "Diese Website ist ein lebendiger Ort für meine Experimente, Fortschritte und kreativen Arbeiten.",
     "curiosity": "Neugier",
     "problem": "Hoch",
@@ -65,15 +65,47 @@
     "storeDescription": "Ein Online-Shop für digitale Geräte mit Warenkorb, Produktfilter und Sortierung, vier Sprachen mit Rechts-nach-links-Unterstützung und Preisen in Rial in der persischen Version.",
     "storeAria": "Computer-Core-Shop ansehen",
     "viewAll": "Alle Projekte ansehen",
-    "loginAria": "Login- und Registrierungsprojekt ansehen"
+    "loginAria": "Login- und Registrierungsprojekt ansehen",
+    "enter": "Bereich öffnen",
+    "catStoreDesc": "Online-Shops und E-Commerce-Projekte",
+    "catLoginDesc": "Designs für Anmeldung, Registrierung und Authentifizierung",
+    "catSingleDesc": "Kreative One-Page-Designs mit Animationen und visuellen Effekten",
+    "catMedicalDesc": "Websites für Kliniken und Gesundheitszentren"
+  },
+  "github": {
+    "label": "04 / GITHUB-AKTIVITÄT",
+    "heading": "Was gerade auf GitHub passiert.",
+    "intro": "Die öffentliche Aktivität meines GitHub-Kontos, live.",
+    "viewProfile": "Profil ansehen ↗",
+    "repos": "Repos",
+    "followers": "Follower",
+    "following": "Folge ich",
+    "live": "Live",
+    "loading": "Aktivitäten werden geladen…",
+    "error": "Aktivitäten konnten nicht geladen werden. Bitte später erneut versuchen.",
+    "empty": "Keine aktuelle öffentliche Aktivität.",
+    "updated": "Zuletzt aktualisiert",
+    "push": "Push nach {repo}",
+    "createRepo": "Repository {repo} erstellt",
+    "createBranch": "Branch in {repo} erstellt",
+    "createTag": "Tag in {repo} erstellt",
+    "delete": "Branch oder Tag in {repo} gelöscht",
+    "star": "{repo} mit Stern markiert",
+    "fork": "{repo} geforkt",
+    "issue": "Issue-Aktivität in {repo}",
+    "pr": "Pull-Request-Aktivität in {repo}",
+    "comment": "Kommentar in {repo}",
+    "release": "Release in {repo} veröffentlicht",
+    "public": "{repo} öffentlich gemacht",
+    "other": "Aktivität in {repo}"
   },
   "journey": {
-    "label": "04 / MEIN WEG",
+    "label": "05 / MEIN WEG",
     "heading": "Jeden Tag einen Schritt weiter als gestern.",
     "description": "Ständig entwickeln, lernen und besser werden."
   },
   "contact": {
-    "label": "05 / LASS UNS IN KONTAKT TRETEN",
+    "label": "06 / LASS UNS IN KONTAKT TRETEN",
     "heading": "Hast du eine Idee? Schick sie mir. Lass sie uns gemeinsam verwirklichen.",
     "description": "Lass uns in Kontakt treten und neue Ideen verwirklichen.",
     "button": "Nachricht senden",
@@ -110,6 +142,15 @@
     "spiderAria": "Login-Seite mit Spinnen-Effekt ansehen",
     "spiderTitle": "Login- und Registrierungsseite mit Spinnen-Effekt",
     "spiderDescription": "Dunkle Oberfläche mit Glaskarte, Tabs für Login und Registrierung und animierten Spinnen, die dem Cursor folgen. Nur Demo.",
-    "spiderCredit": "Spinnen-Animation nach einer Arbeit von meowish angepasst."
+    "spiderCredit": "Spinnen-Animation nach einer Arbeit von meowish angepasst.",
+    "catSingle": "Beeindruckende One-Pager",
+    "catMedical": "Medizinische Websites",
+    "clockTitle": "Spinnenuhr",
+    "clockDescription": "Eine animierte One-Page-Uhr mit Spinne und Zahnrädern im Spinnennetz-Muster, die die echte Uhrzeit anzeigt.",
+    "clockCredit": "Ursprüngliche Uhr-Idee von piyushSoni.",
+    "clockAria": "Spinnenuhr ansehen",
+    "medicalTitle": "Website der Klinik Salamat-No",
+    "medicalDescription": "Eine Klinik-Website mit Fachleistungen, Ärzten, Registrierung und Online-Terminbuchung.",
+    "medicalAria": "Website der Klinik Salamat-No ansehen"
   }
 }

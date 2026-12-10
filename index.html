@@ -26,6 +26,7 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/animations.css">
   <link rel="stylesheet" href="css/orb.css">
+  <link rel="stylesheet" href="css/extras.css">
   <link rel="stylesheet" href="css/responsive.css">
 
   <!-- فایل‌های جاوااسکریپت -->
@@ -33,6 +34,7 @@
   <script src="js/interactions.js" defer></script>
   <script src="js/animations.js" defer></script>
   <script src="js/orb.js" defer></script>
+  <script src="js/github.js" defer></script>
 </head>
 
 <body>
@@ -342,9 +344,8 @@
         <div class="about-copy reveal">
 
           <p data-i18n="about.description">
-            من کامران هستم. علاقه‌مند به فناوری، ساختن و تجربه کردن.
-            از کشف سازوکار چیزها، پیوند دادن ایده‌ها و تبدیل کنجکاوی
-            به پروژه‌های واقعی لذت می‌برم.
+            من کامران هستم؛ عاشق سرعت و ماشین‌سواری. اما فراتر از اینها،
+            به برنامه‌نویسی، ارائه‌ی ایده‌های جدید و حل مشکلات علاقه دارم.
           </p>
 
           <p class="muted" data-i18n="about.secondary">
@@ -451,229 +452,66 @@
 
       </div>
 
-      <!-- پروژه اصلی -->
-      <article class="project-feature reveal">
+      <!-- منوی دسته‌بندی پروژه‌ها -->
+      <div class="cat-cards">
 
-        <a
-          href="https://cumrunfaizi-commits.github.io/my-website/login/index.html"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="project-visual"
-          aria-label="مشاهده پروژه ورود و ثبت‌نام"
-        >
-
-          <div class="project-browser">
-
-            <div class="browser-top">
-
-              <div class="browser-dots">
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-
-              <span class="browser-address">my-project / login</span>
-              <span class="browser-symbol">↗</span>
-
-            </div>
-
-            <div class="login-preview">
-
-              <div class="preview-glow"></div>
-
-              <div class="preview-card">
-
-                <span class="preview-logo"></span>
-
-                <span class="preview-welcome" data-i18n="projects.welcome">
-                  خوش آمدید
-                </span>
-
-                <h3 data-i18n="projects.signIn">ورود به حساب</h3>
-
-                <div class="preview-field">
-                  <span data-i18n="projects.username">نام کاربری یا ایمیل</span>
-                </div>
-
-                <div class="preview-field">
-                  <span data-i18n="projects.password">رمز عبور</span>
-                  <span>● ● ● ● ● ●</span>
-                </div>
-
-                <div class="preview-button" data-i18n="projects.signIn">
-                  ورود به حساب
-                </div>
-
-                <span class="preview-footer">
-                  <span data-i18n="projects.signup">
-                    حساب کاربری ندارید؟ ثبت‌نام کنید
-                  </span>
-                </span>
-
-              </div>
-
-            </div>
-
-          </div>
-
-          <span class="project-image-hint">
-            <span data-i18n="projects.viewLive">مشاهده نسخه زنده</span>
-            <span>↗</span>
+        <a class="cat-card reveal" href="projects.html#store">
+          <span class="cat-card-thumb">
+            <img src="assets/images/projects/computer-core.jpg" alt="" width="1600" height="768" loading="lazy">
           </span>
-
+          <span class="cat-card-body">
+            <span class="cat-card-icon">◈</span>
+            <span class="cat-card-text">
+              <strong data-i18n="projectsPage.catStore">فروشگاهی</strong>
+              <span data-i18n="projects.catStoreDesc">فروشگاه‌های آنلاین و پروژه‌های تجارت الکترونیک</span>
+            </span>
+            <span class="cat-card-go"><span data-i18n="projects.enter">ورود به این بخش</span> <span class="cat-card-arrow">→</span></span>
+          </span>
         </a>
 
-        <!-- توضیحات پروژه -->
-        <div class="project-info">
-
-          <div class="project-meta">
-            <span class="project-status">
-              <span></span>
-              <span data-i18n="projects.completed">تکمیل‌شده</span>
-            </span>
-          </div>
-
-          <h3 data-i18n="projects.login">
-            طراحی رابط کاربری ورود و ثبت‌نام
-          </h3>
-
-          <p data-i18n="projects.loginDescription">
-            طراحی یک رابط کاربری مدرن برای ورود و ایجاد حساب کاربری،
-            با تمرکز بر سادگی، تجربه کاربری و جزئیات بصری.
-          </p>
-
-          <div class="project-tech">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-          </div>
-
-          <div class="project-actions">
-
-            <a
-              href="https://cumrunfaizi-commits.github.io/my-website/login/index.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="project-link project-link-primary"
-            >
-              <span data-i18n="projects.view">مشاهده پروژه</span>
-              <span>↗</span>
-            </a>
-
-            <a
-              href="https://github.com/cumrunfaizi-commits/my-website"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="project-link project-link-secondary"
-            >
-              <span data-i18n="projects.source">کدهای منبع</span>
-              <span>⌘</span>
-            </a>
-
-          </div>
-
-        </div>
-
-      </article>
-
-      <!-- پروژه دوم: فروشگاه Computer Core -->
-      <article class="project-feature project-feature-alt reveal">
-
-        <a
-          href="https://cumrunfaizi-commits.github.io/computer-core/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="project-visual"
-          aria-label="مشاهده فروشگاه Computer Core"
-          data-i18n-aria="projects.storeAria"
-        >
-
-          <div class="project-browser">
-
-            <div class="browser-top">
-
-              <div class="browser-dots">
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-
-              <span class="browser-address">computer-core</span>
-              <span class="browser-symbol">↗</span>
-
-            </div>
-
-            <img
-              class="store-screenshot"
-              src="assets/images/computer-core-preview.jpg"
-              alt=""
-              width="1600"
-              height="768"
-              loading="lazy"
-            >
-
-          </div>
-
-          <span class="project-image-hint">
-            <span data-i18n="projects.viewLive">مشاهده نسخه زنده</span>
-            <span>↗</span>
+        <a class="cat-card reveal" href="projects.html#login">
+          <span class="cat-card-thumb">
+            <img src="assets/images/projects/login-glass.jpg" alt="" width="1600" height="759" loading="lazy">
           </span>
-
+          <span class="cat-card-body">
+            <span class="cat-card-icon">⌘</span>
+            <span class="cat-card-text">
+              <strong data-i18n="projectsPage.catLogin">صفحات ورود و ثبت‌نام</strong>
+              <span data-i18n="projects.catLoginDesc">طراحی رابط کاربری ورود، ثبت‌نام و احراز هویت</span>
+            </span>
+            <span class="cat-card-go"><span data-i18n="projects.enter">ورود به این بخش</span> <span class="cat-card-arrow">→</span></span>
+          </span>
         </a>
 
-        <!-- توضیحات پروژه -->
-        <div class="project-info">
-
-          <div class="project-meta">
-            <span class="project-status">
-              <span></span>
-              <span data-i18n="projects.completed">تکمیل‌شده</span>
+        <a class="cat-card reveal" href="projects.html#single">
+          <span class="cat-card-thumb">
+            <img src="assets/images/projects/spider-clock.jpg" alt="" width="1280" height="720" loading="lazy">
+          </span>
+          <span class="cat-card-body">
+            <span class="cat-card-icon">✦</span>
+            <span class="cat-card-text">
+              <strong data-i18n="projectsPage.catSingle">تک‌صفحه‌ای‌های جذاب</strong>
+              <span data-i18n="projects.catSingleDesc">صفحات تک‌صفحه‌ای خلاقانه با انیمیشن و جلوه‌های بصری</span>
             </span>
-          </div>
+            <span class="cat-card-go"><span data-i18n="projects.enter">ورود به این بخش</span> <span class="cat-card-arrow">→</span></span>
+          </span>
+        </a>
 
-          <h3 data-i18n="projects.store">
-            فروشگاه آنلاین چندزبانه Computer Core
-          </h3>
+        <a class="cat-card reveal" href="projects.html#medical">
+          <span class="cat-card-thumb">
+            <img src="assets/images/projects/medical-clinic.jpg" alt="" width="1280" height="720" loading="lazy">
+          </span>
+          <span class="cat-card-body">
+            <span class="cat-card-icon">✚</span>
+            <span class="cat-card-text">
+              <strong data-i18n="projectsPage.catMedical">سایت‌های پزشکی</strong>
+              <span data-i18n="projects.catMedicalDesc">وب‌سایت کلینیک‌ها و مراکز درمانی</span>
+            </span>
+            <span class="cat-card-go"><span data-i18n="projects.enter">ورود به این بخش</span> <span class="cat-card-arrow">→</span></span>
+          </span>
+        </a>
 
-          <p data-i18n="projects.storeDescription">
-            فروشگاه آنلاین لوازم دیجیتال با سبد خرید، فیلتر و مرتب‌سازی محصولات،
-            پشتیبانی از چهار زبان و چیدمان راست‌به‌چپ، و نمایش قیمت به ریال در نسخه فارسی.
-          </p>
-
-          <div class="project-tech">
-            <span>React</span>
-            <span>Vite</span>
-            <span>React Router</span>
-            <span>i18n</span>
-          </div>
-
-          <div class="project-actions">
-
-            <a
-              href="https://cumrunfaizi-commits.github.io/computer-core/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="project-link project-link-primary"
-            >
-              <span data-i18n="projects.view">مشاهده پروژه</span>
-              <span>↗</span>
-            </a>
-
-            <a
-              href="https://github.com/cumrunfaizi-commits/computer-core"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="project-link project-link-secondary"
-            >
-              <span data-i18n="projects.source">کدهای منبع</span>
-              <span>⌘</span>
-            </a>
-
-          </div>
-
-        </div>
-
-      </article>
+      </div>
 
       <!-- دکمه مشاهده همه پروژه‌ها -->
       <div class="projects-more reveal">
@@ -697,6 +535,47 @@
 
     </section>
 
+    <!-- فعالیت زنده گیت‌هاب -->
+    <section class="section-shell section-block github-section" id="github">
+
+      <div class="section-heading reveal">
+        <span class="section-label" data-i18n="github.label">۰۴ / فعالیت گیت‌هاب</span>
+        <h2 data-i18n="github.heading">آنچه همین حالا روی گیت‌هاب اتفاق می‌افتد.</h2>
+        <p class="projects-intro" data-i18n="github.intro">فعالیت‌های عمومی حساب گیت‌هاب من، به‌صورت زنده.</p>
+      </div>
+
+      <div class="gh-panel reveal" id="gh-panel" data-user="cumrunfaizi-commits">
+
+        <div class="gh-top">
+          <a class="gh-profile" id="gh-profile" href="https://github.com/cumrunfaizi-commits" target="_blank" rel="noopener noreferrer">
+            <img class="gh-avatar" id="gh-avatar" src="https://github.com/cumrunfaizi-commits.png?size=96" alt="" width="48" height="48">
+            <span class="gh-id">
+              <strong>cumrunfaizi-commits</strong>
+              <span data-i18n="github.viewProfile">مشاهده پروفایل ↗</span>
+            </span>
+          </a>
+
+          <div class="gh-stats">
+            <div><strong id="gh-repos">–</strong><span data-i18n="github.repos">مخزن</span></div>
+            <div><strong id="gh-followers">–</strong><span data-i18n="github.followers">دنبال‌کننده</span></div>
+            <div><strong id="gh-following">–</strong><span data-i18n="github.following">دنبال‌شده</span></div>
+          </div>
+
+          <span class="gh-live"><span class="status-dot"></span><span data-i18n="github.live">زنده</span></span>
+        </div>
+
+        <ul class="gh-feed" id="gh-feed" aria-live="polite">
+          <li class="gh-state" data-i18n="github.loading">در حال دریافت فعالیت‌ها…</li>
+        </ul>
+
+        <div class="gh-foot">
+          <span class="gh-updated" id="gh-updated"></span>
+        </div>
+
+      </div>
+
+    </section>
+
     <!-- مسیر یادگیری -->
     <section
       class="section-shell section-block journey-section"
@@ -706,7 +585,7 @@
       <div class="section-heading reveal">
 
         <span class="section-label" data-i18n="journey.label">
-          ۰۴ / مسیر یادگیری
+          ۰۵ / مسیر یادگیری
         </span>
 
         <h2 data-i18n="journey.heading">
@@ -736,7 +615,7 @@
       <div class="contact-panel reveal">
 
         <span class="section-label" data-i18n="contact.label">
-          ۰۵ / در ارتباط باشیم
+          ۰۶ / در ارتباط باشیم
         </span>
 
         <h2 data-i18n="contact.heading">

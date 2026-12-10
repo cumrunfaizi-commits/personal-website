@@ -25,7 +25,7 @@
   "about": {
     "label": "01 / ABOUT ME",
     "heading": "Curiosity Drives Everything.",
-    "description": "I'm Kamran, passionate about technology, building, and experimenting. I enjoy discovering how things work, connecting ideas, and turning curiosity into real projects.",
+    "description": "I'm Kamran — I love speed and driving. But beyond that, I'm passionate about programming, coming up with new ideas, and solving problems.",
     "secondary": "This website is a living space for my experiences, progress, and the things I create.",
     "curiosity": "Curiosity",
     "problem": "Problem Solving",
@@ -64,15 +64,47 @@
     "storeDescription": "An online store for digital devices with a shopping cart, product filtering and sorting, four languages with right-to-left support, and prices shown in Rial in the Persian version.",
     "storeAria": "View the Computer Core store",
     "viewAll": "View all projects",
-    "loginAria": "View the login and registration project"
+    "loginAria": "View the login and registration project",
+    "enter": "Enter this section",
+    "catStoreDesc": "Online stores and e-commerce projects",
+    "catLoginDesc": "Sign-in, sign-up and authentication interface designs",
+    "catSingleDesc": "Creative single-page designs with animation and visual effects",
+    "catMedicalDesc": "Websites for clinics and healthcare centers"
+  },
+  "github": {
+    "label": "04 / GITHUB ACTIVITY",
+    "heading": "What's happening on GitHub right now.",
+    "intro": "The public activity of my GitHub account, live.",
+    "viewProfile": "View profile ↗",
+    "repos": "Repos",
+    "followers": "Followers",
+    "following": "Following",
+    "live": "Live",
+    "loading": "Loading activity…",
+    "error": "Couldn't load activity. Please try again later.",
+    "empty": "No recent public activity.",
+    "updated": "Last updated",
+    "push": "Pushed to {repo}",
+    "createRepo": "Created repository {repo}",
+    "createBranch": "Created a branch in {repo}",
+    "createTag": "Created a tag in {repo}",
+    "delete": "Deleted a branch or tag in {repo}",
+    "star": "Starred {repo}",
+    "fork": "Forked {repo}",
+    "issue": "Issue activity in {repo}",
+    "pr": "Pull request activity in {repo}",
+    "comment": "Commented in {repo}",
+    "release": "Published a release in {repo}",
+    "public": "Made {repo} public",
+    "other": "Activity in {repo}"
   },
   "journey": {
-    "label": "04 / LEARNING JOURNEY",
+    "label": "05 / LEARNING JOURNEY",
     "heading": "One Step Ahead Every Day.",
     "description": "Always learning, building, and improving."
   },
   "contact": {
-    "label": "05 / LET'S CONNECT",
+    "label": "06 / LET'S CONNECT",
     "heading": "Have an Idea?",
     "description": "Send it over. Let's move forward together.",
     "button": "Send a Message",
@@ -104,6 +136,15 @@
     "spiderAria": "View the login page with spider effect",
     "spiderTitle": "Login & Sign-up Page with Spider Effect",
     "spiderDescription": "A dark interface with a glass card, login and sign-up tabs, and animated spiders that follow the cursor. Demo only.",
-    "spiderCredit": "Spider animation adapted from meowish's work."
+    "spiderCredit": "Spider animation adapted from meowish's work.",
+    "catSingle": "Stunning One-Page Sites",
+    "catMedical": "Medical Websites",
+    "clockTitle": "Spider Clock",
+    "clockDescription": "An animated single-page clock with a spider and web-patterned gears that shows the real time.",
+    "clockCredit": "Original clock concept by piyushSoni.",
+    "clockAria": "View the spider clock",
+    "medicalTitle": "Salamat-No Clinic Website",
+    "medicalDescription": "A clinic website presenting specialist services, doctors, registration and online appointment booking.",
+    "medicalAria": "View the Salamat-No Clinic website"
   }
 }

@@ -25,7 +25,7 @@
   "about": {
     "label": "01 / 私について",
     "heading": "好奇心がすべてを動かす。",
-    "description": "私はKamranです。テクノロジーやものづくり、新しい挑戦に情熱を持っています。物事の仕組みを知り、アイデアをつなぎ、好奇心を実際のプロジェクトに変えることが好きです。",
+    "description": "Kamran です。スピードとドライブが大好きです。それ以上に、プログラミングや新しいアイデアを出すこと、問題を解決することに情熱を持っています。",
     "secondary": "このウェブサイトは、私の経験や成長、そして制作したものを紹介する場所です。",
     "curiosity": "好奇心",
     "problem": "問題解決",
@@ -64,15 +64,47 @@
     "storeDescription": "デジタル機器のオンラインストア。ショッピングカート、商品の絞り込みと並べ替え、右から左への表示に対応した4言語、ペルシア語版ではリアル建ての価格表示を備えています。",
     "storeAria": "Computer Core ストアを見る",
     "viewAll": "すべてのプロジェクトを見る",
-    "loginAria": "ログイン・登録プロジェクトを見る"
+    "loginAria": "ログイン・登録プロジェクトを見る",
+    "enter": "このセクションへ",
+    "catStoreDesc": "オンラインストアと EC プロジェクト",
+    "catLoginDesc": "ログイン・登録・認証画面のデザイン",
+    "catSingleDesc": "アニメーションと視覚効果を使ったクリエイティブなワンページ",
+    "catMedicalDesc": "クリニックや医療機関のウェブサイト"
+  },
+  "github": {
+    "label": "04 / GITHUB アクティビティ",
+    "heading": "いまこの瞬間の GitHub の動き。",
+    "intro": "私の GitHub アカウントの公開アクティビティをリアルタイムで。",
+    "viewProfile": "プロフィールを見る ↗",
+    "repos": "リポジトリ",
+    "followers": "フォロワー",
+    "following": "フォロー中",
+    "live": "ライブ",
+    "loading": "アクティビティを読み込み中…",
+    "error": "読み込めませんでした。しばらくしてからもう一度お試しください。",
+    "empty": "最近の公開アクティビティはありません。",
+    "updated": "最終更新",
+    "push": "{repo} にプッシュ",
+    "createRepo": "リポジトリ {repo} を作成",
+    "createBranch": "{repo} にブランチを作成",
+    "createTag": "{repo} にタグを作成",
+    "delete": "{repo} のブランチまたはタグを削除",
+    "star": "{repo} にスターを付けました",
+    "fork": "{repo} をフォーク",
+    "issue": "{repo} の Issue アクティビティ",
+    "pr": "{repo} のプルリクエスト アクティビティ",
+    "comment": "{repo} にコメント",
+    "release": "{repo} でリリースを公開",
+    "public": "{repo} を公開に変更",
+    "other": "{repo} でのアクティビティ"
   },
   "journey": {
-    "label": "04 / 学習の歩み",
+    "label": "05 / 学習の歩み",
     "heading": "昨日より一歩先へ。",
     "description": "学び、作り、成長し続けます。"
   },
   "contact": {
-    "label": "05 / つながりましょう",
+    "label": "06 / つながりましょう",
     "heading": "何かアイデアがありますか？",
     "description": "ぜひ聞かせてください。一緒に前へ進みましょう。",
     "button": "メッセージを送る",
@@ -104,6 +136,15 @@
     "spiderAria": "クモのエフェクト付きログインページを見る",
     "spiderTitle": "クモのエフェクト付きログイン・登録ページ",
     "spiderDescription": "ガラス調のカード、ログインと登録のタブ、カーソルを追いかけるクモのアニメーションを備えたダークなUI。デモ版です。",
-    "spiderCredit": "クモのアニメーションは meowish の作品を改変したものです。"
+    "spiderCredit": "クモのアニメーションは meowish の作品を改変したものです。",
+    "catSingle": "魅力的なワンページサイト",
+    "catMedical": "医療系サイト",
+    "clockTitle": "スパイダークロック",
+    "clockDescription": "クモと蜘蛛の巣模様の歯車が登場する、実際の時刻を表示するワンページのアニメーション時計。",
+    "clockCredit": "時計の元デザインは piyushSoni によるものです。",
+    "clockAria": "スパイダークロックを見る",
+    "medicalTitle": "Salamat-No クリニックのサイト",
+    "medicalDescription": "専門診療、医師紹介、会員登録、オンライン予約を備えたクリニックのウェブサイト。",
+    "medicalAria": "Salamat-No クリニックのサイトを見る"
   }
 }

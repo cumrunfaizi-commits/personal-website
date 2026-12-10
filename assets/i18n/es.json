@@ -26,7 +26,7 @@
   "about": {
     "label": "01 / SOBRE MÍ",
     "heading": "La curiosidad es la fuerza que impulsa todo.",
-    "description": "Soy Kamran y me interesan la tecnología, la creación y la experimentación. Disfruto descubriendo cómo funcionan las cosas, conectando ideas y convirtiendo la curiosidad en proyectos reales.",
+    "description": "Soy Kamran: me apasiona la velocidad y conducir. Pero, más allá de eso, me interesan la programación, aportar ideas nuevas y resolver problemas.",
     "secondary": "Este sitio web es un espacio vivo para mis experimentos, avances y creaciones.",
     "curiosity": "Curiosidad",
     "problem": "Alta",
@@ -65,15 +65,47 @@
     "storeDescription": "Una tienda en línea de dispositivos digitales con carrito de compras, filtrado y ordenación de productos, cuatro idiomas con soporte de derecha a izquierda y precios en riales en la versión persa.",
     "storeAria": "Ver la tienda Computer Core",
     "viewAll": "Ver todos los proyectos",
-    "loginAria": "Ver el proyecto de acceso y registro"
+    "loginAria": "Ver el proyecto de acceso y registro",
+    "enter": "Entrar en esta sección",
+    "catStoreDesc": "Tiendas en línea y proyectos de comercio electrónico",
+    "catLoginDesc": "Diseños de inicio de sesión, registro y autenticación",
+    "catSingleDesc": "Diseños creativos de una sola página con animaciones y efectos visuales",
+    "catMedicalDesc": "Sitios web para clínicas y centros de salud"
+  },
+  "github": {
+    "label": "04 / ACTIVIDAD EN GITHUB",
+    "heading": "Lo que está pasando ahora mismo en GitHub.",
+    "intro": "La actividad pública de mi cuenta de GitHub, en vivo.",
+    "viewProfile": "Ver perfil ↗",
+    "repos": "Repos",
+    "followers": "Seguidores",
+    "following": "Siguiendo",
+    "live": "En vivo",
+    "loading": "Cargando actividad…",
+    "error": "No se pudo cargar la actividad. Inténtalo más tarde.",
+    "empty": "No hay actividad pública reciente.",
+    "updated": "Última actualización",
+    "push": "Push a {repo}",
+    "createRepo": "Repositorio {repo} creado",
+    "createBranch": "Rama creada en {repo}",
+    "createTag": "Etiqueta creada en {repo}",
+    "delete": "Rama o etiqueta eliminada en {repo}",
+    "star": "Estrella a {repo}",
+    "fork": "Fork de {repo}",
+    "issue": "Actividad de issues en {repo}",
+    "pr": "Actividad de pull requests en {repo}",
+    "comment": "Comentario en {repo}",
+    "release": "Versión publicada en {repo}",
+    "public": "{repo} ahora es público",
+    "other": "Actividad en {repo}"
   },
   "journey": {
-    "label": "04 / MI TRAYECTORIA",
+    "label": "05 / MI TRAYECTORIA",
     "heading": "Cada día, un paso más adelante que ayer.",
     "description": "Siempre creando, aprendiendo y mejorando."
   },
   "contact": {
-    "label": "05 / CONECTEMOS",
+    "label": "06 / CONECTEMOS",
     "heading": "¿Tienes una idea? Envíamela. Hagámosla realidad juntos.",
     "description": "Conectemos y demos vida a nuevas ideas.",
     "button": "Enviar un mensaje",
@@ -110,6 +142,15 @@
     "spiderAria": "Ver la página de acceso con efecto araña",
     "spiderTitle": "Página de acceso y registro con efecto araña",
     "spiderDescription": "Una interfaz oscura con tarjeta de cristal, pestañas de acceso y registro y arañas animadas que siguen el cursor. Solo demostración.",
-    "spiderCredit": "Animación de arañas adaptada de un trabajo de meowish."
+    "spiderCredit": "Animación de arañas adaptada de un trabajo de meowish.",
+    "catSingle": "Páginas únicas atractivas",
+    "catMedical": "Sitios médicos",
+    "clockTitle": "Reloj araña",
+    "clockDescription": "Un reloj animado de una sola página con una araña y engranajes con forma de telaraña que muestra la hora real.",
+    "clockCredit": "Concepto original del reloj de piyushSoni.",
+    "clockAria": "Ver el reloj araña",
+    "medicalTitle": "Sitio web de la clínica Salamat-No",
+    "medicalDescription": "Sitio de una clínica con servicios especializados, médicos, registro y reserva de citas en línea.",
+    "medicalAria": "Ver el sitio de la clínica Salamat-No"
   }
 }

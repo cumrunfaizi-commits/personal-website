@@ -186,6 +186,11 @@
 
     // به‌روزرسانی منوی زبان
     updateLanguageMenu();
+
+    // اطلاع به بقیه اسکریپت‌ها (مثل فعالیت گیت‌هاب)
+    window.dispatchEvent(new CustomEvent('site:language', {
+      detail: { language: currentLanguage, t: getTranslation }
+    }));
   }
 
   // بارگذاری فایل زبان
